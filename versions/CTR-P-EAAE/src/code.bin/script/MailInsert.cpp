@@ -44,7 +44,7 @@ void MailInsert::VF123() {}
 
 void MailInsert::VF124() {}
 
-HasVF07 * MailInsert::VF134()
+TwentyC * MailInsert::VF134()
 {
 	return 0;
 }

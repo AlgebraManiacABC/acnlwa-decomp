@@ -406,7 +406,7 @@ FortyFour * Insert::VF130(uint r1)
 	return &unk_0x10c8[r1];
 }
 
-HasVF07 * Insert::VF131()
+FortyFour * Insert::VF131()
 {
 	return &unk_0x1370;
 }
@@ -421,17 +421,17 @@ FortyFour * Insert::VF133(uint r1)
 	return &unk_0x165c[r1];
 }
 
-HasVF07 * Insert::VF134()
+TwentyC * Insert::VF134()
 {
 	return &unk_0x1904;
 }
 
-void * Insert::VF136()
+TwentyC * Insert::VF136()
 {
 	return &unk_0x1930;
 }
 
-void * Insert::VF137()
+TwentyC * Insert::VF137()
 {
 	return &unk_0x195c;
 }
@@ -441,22 +441,22 @@ ThirtyFour * Insert::VF138(uint r1)
 	return &unk_0x1988[r1];
 }
 
-HasVF07 * Insert::VF139()
+TwentyC * Insert::VF139()
 {
 	return &unk_0x1b90;
 }
 
-HasVF07 * Insert::VF140()
+TwentyC * Insert::VF140()
 {
 	return &unk_0x1bbc;
 }
 
-HasVF07 * Insert::VF141()
+Thirty * Insert::VF141()
 {
 	return &unk_0x1be8;
 }
 
-HasVF07 * Insert::VF142()
+TwentyC * Insert::VF142()
 {
 	return &unk_0x1c18;
 }
@@ -466,12 +466,12 @@ Sixty * Insert::VF144(uint r1)
 	return &unk_0x1c44[r1];
 }
 
-HasVF07 * Insert::VF145()
+SeventyFour * Insert::VF145()
 {
 	return &unk_0x2004;
 }
 
-HasVF07 * Insert::VF146()
+SeventyFour * Insert::VF146()
 {
 	return &unk_0x2078;
 }
@@ -516,12 +516,12 @@ FiftyC * Insert::VF154(uint r1)
 	return &unk_0x3c44[r1];
 }
 
-HasVF07 * Insert::VF157()
+Thirty * Insert::VF157()
 {
 	return &unk_0x3fdc;
 }
 
-HasVF07 * Insert::VF158()
+ThirtyFour * Insert::VF158()
 {
 	return &unk_0x400c;
 }
@@ -566,7 +566,7 @@ HasVF07 * Insert::VF167()
 	return &unk_0x5b98;
 }
 
-HasVF07 * Insert::VF168()
+TwentyC * Insert::VF168()
 {
 	return &unk_0x5bec;
 }
@@ -616,7 +616,7 @@ Sixty * Insert::VF177(uint r1)
 	return &unk_0x10050[r1];
 }
 
-HasVF07 * Insert::VF178()
+FiftyC * Insert::VF178()
 {
 	return &unk_0x10410;
 }
