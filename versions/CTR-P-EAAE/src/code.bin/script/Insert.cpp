@@ -581,7 +581,10 @@ EfftyFour * Insert::VF170(uint r1)
 	return &unk_0x5c34[r1];
 }
 
-void Insert::VF171() {}
+EfftyFour * Insert::VF171(short r1, uint r2)
+{
+    return &unk_0x7220[r1][r2];
+}
 
 void Insert::VF172()
 {

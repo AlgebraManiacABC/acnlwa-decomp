@@ -262,7 +262,7 @@ public:
     virtual HasVF07 * VF168();
     virtual HasVF07 * VF169();
     virtual EfftyFour * VF170(uint);
-    virtual void VF171();
+    virtual EfftyFour * VF171(short, uint);
     virtual void VF172();
     virtual TwentyC * VF173(uint);
     virtual TwentyC * VF174(uint);
