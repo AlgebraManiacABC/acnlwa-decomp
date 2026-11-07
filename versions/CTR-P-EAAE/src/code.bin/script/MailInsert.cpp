@@ -32,34 +32,70 @@ void MailInsert::VF93() {}
 
 void MailInsert::VF118() {}
 
-void MailInsert::VF119() {}
-
-void MailInsert::VF120() {}
-
-void MailInsert::VF121() {}
-
-void MailInsert::VF122() {}
-
-void MailInsert::VF123() {}
-
-void MailInsert::VF124() {}
-
-TwentyC * MailInsert::VF134()
+WordNumDigit * MailInsert::VF119()
 {
-	return 0;
+	return &unk_0x11cd4;
 }
 
-void MailInsert::VF135() {}
+WordFix<33u> * MailInsert::VF120()
+{
+	return &unk_0x11d18;
+}
 
-void MailInsert::VF143() {}
+WordFix<33u> * MailInsert::VF121()
+{
+	return &unk_0x11d74;
+}
 
-void MailInsert::VF155() {}
+WordNumDigit * MailInsert::VF122()
+{
+	return &unk_0x11dd0;
+}
 
-void MailInsert::VF156() {}
+WordNumDigit * MailInsert::VF123()
+{
+	return &unk_0x11e14;
+}
 
-void MailInsert::VF163() {}
+WordNumDigit * MailInsert::VF124()
+{
+	return &unk_0x11e58;
+}
 
-void MailInsert::VF188() {}
+WordFix<9u> * MailInsert::VF134()
+{
+	return &unk_0x11e9c;
+}
+
+WordPtr * MailInsert::VF135()
+{
+	return &unk_0x11ec8;
+}
+
+WordFix<13u> * MailInsert::VF143()
+{
+	return &unk_0x11efc;
+}
+
+WordFix<12u> * MailInsert::VF155()
+{
+	return &unk_0x11f28;
+}
+
+WordFix<13u> * MailInsert::VF156()
+{
+	return &unk_0x11f58;
+}
+
+WordFix<22u> * MailInsert::VF163(uint r1)
+{
+	return &unk_0x11f8c[r1];
+}
+
+WordPtr * MailInsert::VF188()
+{
+	return &unk_0x12234;
+}
 
 void MailInsert::VF189() {}
 

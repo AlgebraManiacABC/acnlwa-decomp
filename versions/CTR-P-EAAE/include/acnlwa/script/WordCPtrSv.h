@@ -8,7 +8,7 @@ namespace script {
 class WordCPtrSv : public ::script::WordCPtr {
 public:
     virtual ~WordCPtrSv();
-    virtual void VF11();
+    virtual uint VF11();
 };
 
 }  // namespace script

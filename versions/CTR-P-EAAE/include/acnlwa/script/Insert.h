@@ -1,98 +1,16 @@
 #ifndef ACNLWA_SCRIPT_INSERT_H
 #define ACNLWA_SCRIPT_INSERT_H
 
+#include "acnlwa/script/WordKey.h"
+#include "acnlwa/script/WordNumDigit.h"
 #include "types.h"
+#include <new>
 
 namespace script {
 
-class HasVF07 {
-    public:
-    virtual ~HasVF07();
-    virtual void VF02();
-    virtual void VF03();
-    virtual void VF04();
-    virtual void VF05(...);
-    virtual void VF06();
-    virtual void VF07();
-    static inline void callVF05(HasVF07 * s, uint r1) { s->VF05(r1); }
-    static inline void callVF07(HasVF07 * s) { s->VF07(); }
-};
-
-class SeventyC {
-	public:
-	char unk_0x00[0x7c];
-};
-
-class CeetyC {
-	public:
-	char unk_0x00[0xcc];
-};
-
-class NinetyFour {
-	public:
-	char unk_0x00[0x94];
-};
-
-class SeventyFour : public HasVF07 {
-	public:
-	virtual ~SeventyFour();
-	char unk_0x04[0x70];
-};
-
-class SixtyFour : public HasVF07 {
-	public:
-	virtual ~SixtyFour();
-	char unk_0x04[0x60];
-};
-
-class Sixty : public HasVF07 {
-	public:
-	virtual ~Sixty();
-	char unk_0x04[0x5c];
-};
-
-class ThirtyFour : public HasVF07 {
-	public:
-	virtual ~ThirtyFour();
-	char unk_0x04[0x30];
-};
-
-class Thirty : public HasVF07 {
-	public:
-	virtual ~Thirty();
-	char unk_0x04[0x2c];
-};
-
-class TwentyC : public HasVF07 {
-	public:
-	virtual ~TwentyC();
-	char unk_0x04[0x28];
-};
-
-class EfftyFour : public HasVF07 {
-    public:
-    virtual ~EfftyFour();
-    char unk_0x04[0xf0];
-};
-    
-class FortyFour : public HasVF07 {
-    public:
-    virtual ~FortyFour();
-    char unk_0x04[0x3a];
-    char unk_0x3e;
-    uint unk_0x40;
-};
-
-class FiftyC : public HasVF07 {
-    public:
-    virtual ~FiftyC();
-    char pad[0x58];
-};
-
 class Insert {
 public:
-    virtual void VF00() = 0;
-    virtual void VF01() = 0;
+	virtual ~Insert() = 0;
     virtual void VF02();
     virtual void VF03(uint);
     virtual void VF04(uint);
@@ -110,7 +28,7 @@ public:
     virtual void VF16();
     virtual void VF17();
     virtual void VF18();
-    virtual void VF19(FortyFour *, uint);
+    virtual void VF19(WordNumDigit *, uint);
     virtual void VF20();
     virtual void VF21(uint, uint);
     virtual void VF22();
@@ -118,28 +36,28 @@ public:
     virtual void VF24();
     virtual void VF25();
     virtual void VF26();
-    virtual void VF27(uint);
-    virtual void VF28(uint);
-    virtual void VF29(uint);
-    virtual void VF30(uint);
-    virtual void VF31(uint);
-    virtual void VF32(uint, uint);
-    virtual void VF33(uint, short, uint);
-    virtual void VF34(uint, uint);
-    virtual void VF35(uint, uint);
-    virtual void VF36(uint, uint);
-    virtual void VF37(uint, uint);
-    virtual void VF38(uint, uint);
-    virtual void VF39(uint);
-    virtual void VF40(uint, uint);
+    virtual void VF27(WordPtr *);
+    virtual void VF28(WordPtr *);
+    virtual void VF29(WordPtr *);
+    virtual void VF30(WordPtr *);
+    virtual void VF31(WordPtr *);
+    virtual void VF32(WordPtr *, uint);
+    virtual void VF33(WordPtr *, short, uint);
+    virtual void VF34(WordPtr *, uint);
+    virtual void VF35(WordPtr *, uint);
+    virtual void VF36(WordPtr *, uint);
+    virtual void VF37(WordPtr *, uint);
+    virtual void VF38(WordPtr *, uint);
+    virtual void VF39(WordPtr *);
+    virtual void VF40(WordPtr *, uint);
     virtual void VF41();
-    virtual void VF42(uint);
-    virtual void VF43(uint, uint);
-    virtual void VF44(uint, uint);
-    virtual void VF45(uint, uint);
-    virtual void VF46(uint, uint);
-    virtual void VF47(uint, uint);
-    virtual void VF48(uint);
+    virtual void VF42(WordPtr *);
+    virtual void VF43(WordPtr *, uint);
+    virtual void VF44(WordPtr *, uint);
+    virtual void VF45(WordPtr *, uint);
+    virtual void VF46(WordPtr *, uint);
+    virtual void VF47(WordPtr *, uint);
+    virtual void VF48(WordPtr *);
     virtual void VF49() = 0;
     virtual void VF50() = 0;
     virtual void VF51() = 0;
@@ -210,142 +128,139 @@ public:
     virtual void VF116();
     virtual void VF117();
     virtual void VF118() {}
-    virtual void VF119() = 0;
-    virtual void VF120() = 0;
-    virtual void VF121() = 0;
-    virtual void VF122() = 0;
-    virtual void VF123() = 0;
-    virtual void VF124() = 0;
-    virtual FortyFour * VF125(uint);
-    virtual FortyFour * VF126(uint);
-    virtual FiftyC * VF127(uint);
-    virtual FiftyC * VF128(uint);
-    virtual FortyFour * VF129(uint);
-    virtual FortyFour * VF130(uint);
-    virtual FortyFour * VF131();
-    virtual FortyFour * VF132(uint);
-    virtual FortyFour * VF133(uint);
-    virtual TwentyC * VF134();
-    virtual void VF135() = 0;
-    virtual TwentyC * VF136();
-    virtual TwentyC * VF137();
-    virtual ThirtyFour * VF138(uint r1);
-    virtual TwentyC * VF139();
-    virtual TwentyC * VF140();
-    virtual Thirty * VF141();
-    virtual TwentyC * VF142();
-    virtual void VF143() = 0;
-    virtual Sixty * VF144(uint);
-    virtual SeventyFour * VF145();
-    virtual SeventyFour * VF146();
-    virtual FiftyC * VF147(uint);
-    virtual FiftyC * VF148(uint);
-    virtual FiftyC * VF149(uint);
-    virtual FiftyC * VF150(uint);
-    virtual NinetyFour * VF151(uint);
-    virtual FiftyC * VF152(uint);
-    virtual FiftyC * VF153(uint);
-    virtual FiftyC * VF154(uint);
-    virtual void VF155() = 0;
-    virtual void VF156() = 0;
-    virtual Thirty * VF157();
-    virtual ThirtyFour * VF158();
-    virtual SeventyFour * VF159(uint);
-    virtual TwentyC * VF160(uint);
-    virtual TwentyC * VF161(uint);
-    virtual CeetyC * VF162(uint);
-    virtual void VF163() = 0;
-    virtual SeventyFour * VF164(uint);
-    virtual SeventyC * VF165(uint);
-    virtual ThirtyFour * VF166(uint);
-    virtual HasVF07 * VF167();
-    virtual TwentyC * VF168();
-    virtual HasVF07 * VF169();
-    virtual EfftyFour * VF170(uint);
-    virtual EfftyFour * VF171(short, uint);
-    virtual void VF172();
-    virtual TwentyC * VF173(uint);
-    virtual TwentyC * VF174(uint);
-    virtual TwentyC * VF175(uint);
-    virtual FiftyC * VF176(uint);
-    virtual Sixty * VF177(uint);
-    virtual FiftyC * VF178();
-    virtual SixtyFour * VF179(uint);
-    virtual void * VF180();
-    virtual HasVF07 * VF181();
-    virtual FiftyC * VF182(uint);
-    virtual Thirty * VF183(uint);
-    virtual SeventyFour * VF184(uint);
-    virtual SeventyFour * VF185(uint);
-    virtual SeventyFour * VF186(uint);
-    virtual HasVF07 * VF187();
-    virtual void VF188();
+    virtual WordNumDigit * VF119() = 0;
+    virtual WordFix<33u> * VF120() = 0;
+    virtual WordFix<33u> * VF121() = 0;
+    virtual WordNumDigit * VF122() = 0;
+    virtual WordNumDigit * VF123() = 0;
+    virtual WordNumDigit * VF124() = 0;
+    virtual WordNumDigit * VF125(uint);
+    virtual WordNumDigit * VF126(uint);
+    virtual WordFix<33u> * VF127(uint);
+    virtual WordFix<33u> * VF128(uint);
+    virtual WordNumDigit * VF129(uint);
+    virtual WordNumDigit * VF130(uint);
+    virtual WordFix<19u> * VF131();
+    virtual WordNumDigit * VF132(uint);
+    virtual WordNumDigit * VF133(uint);
+    virtual WordFix<9u> * VF134();
+    virtual WordPtr * VF135() = 0;
+    virtual WordFix<9u> * VF136();
+    virtual WordFix<9u> * VF137();
+    virtual WordKey<9u,int> * VF138(uint r1);
+    virtual WordFix<9u> * VF139();
+    virtual WordFix<9u> * VF140();
+    virtual WordFix<11u> * VF141();
+    virtual WordFix<9u> * VF142();
+    virtual WordFix<13u> * VF143() = 0;
+    virtual WordFix<36u> * VF144(uint);
+    virtual WordFix<45u> * VF145();
+    virtual WordFix<45u> * VF146();
+    virtual WordKey<29u,int> * VF147(uint);
+    virtual WordKey<29u,int> * VF148(uint);
+    virtual WordKey<29u,int> * VF149(uint);
+    virtual WordKey<29u,int> * VF150(uint);
+    virtual WordKey<57u,int> * VF151(uint);
+    virtual WordKey<29u,int> * VF152(uint);
+    virtual WordKey<29u,int> * VF153(uint);
+    virtual WordKey<29u,int> * VF154(uint);
+    virtual WordFix<12u> * VF155() = 0;
+    virtual WordFix<13u> * VF156() = 0;
+    virtual WordFix<12u> * VF157();
+    virtual WordFix<13u> * VF158();
+    virtual WordFix<45u> * VF159(uint);
+    virtual WordFix<9u> * VF160(uint);
+    virtual WordFix<9u> * VF161(uint);
+    virtual WordKey<85u,int> * VF162(uint);
+    virtual WordFix<22u> * VF163(uint) = 0;
+    virtual WordFix<45u> * VF164(uint);
+    virtual WordKey<45u,int> * VF165(uint);
+    virtual WordKey<9u,int> * VF166(uint);
+    virtual WordFix<29u> * VF167();
+    virtual WordFix<9u> * VF168();
+    virtual WordFix<2u> * VF169();
+    virtual WordFix<109u> * VF170(uint);
+    virtual WordFix<109u> * VF171(short, uint);
+    virtual WordPtr * VF172();
+    virtual WordFix<9u> * VF173(uint);
+    virtual WordFix<9u> * VF174(uint);
+    virtual WordFix<9u> * VF175(uint);
+    virtual WordFix<33u> * VF176(uint);
+    virtual WordFix<36u> * VF177(uint);
+    virtual WordFix<33u> * VF178();
+    virtual WordFix<38u> * VF179(uint);
+    virtual WordFix<15u> * VF180();
+    virtual WordFix<65u> * VF181();
+    virtual WordFix<33u> * VF182(uint);
+    virtual WordFix<11u> * VF183(uint);
+    virtual WordFix<45u> * VF184(uint);
+    virtual WordFix<45u> * VF185(uint);
+    virtual WordFix<45u> * VF186(uint);
+    virtual WordFix<64u> * VF187();
+    virtual WordPtr * VF188();
     virtual void VF189() = 0;
     virtual void VF190() = 0;
     virtual uint VF191() { return 0; }
 
     private:
     char unk_0x0004[0x4];
-    FortyFour unk_0x0008[0x10];
-    FortyFour unk_0x0448[0xa];
-    FiftyC unk_0x06f0[0xa];
-    FiftyC unk_0x0a88[0xa];
-    FortyFour unk_0x0e20[0xa];
-    FortyFour unk_0x10c8[0xa];
-    FortyFour unk_0x1370;
-    FortyFour unk_0x13b4[0xa];
-    FortyFour unk_0x165c[0xa];
-    TwentyC unk_0x1904;
-	TwentyC unk_0x1930;
-	TwentyC unk_0x195c;
-	ThirtyFour unk_0x1988[0xa];
-	TwentyC unk_0x1b90;
-    TwentyC unk_0x1bbc;
-	Thirty unk_0x1be8;
-	TwentyC unk_0x1c18;
-	Sixty unk_0x1c44[0xa];
-	SeventyFour unk_0x2004;
-	SeventyFour unk_0x2078;
-	FiftyC unk_0x20ec[0xa];
-	FiftyC unk_0x2484[0xa];
-	FiftyC unk_0x281c[0xa];
-	FiftyC unk_0x2bb4[0xa];
-	NinetyFour unk_0x2f4c[0xa];
-	FiftyC unk_0x3514[0xa];
-	FiftyC unk_0x38ac[0xa];
-	FiftyC unk_0x3c44[0xa];
-	Thirty unk_0x3fdc;
-	ThirtyFour unk_0x400c;
-	SeventyFour unk_0x4040[0xa];
-	TwentyC unk_0x44c8[0xa];
-	TwentyC unk_0x4680[0xa];
-	CeetyC unk_0x4838[0xa];
-	SeventyFour unk_0x5030[0xa];
-	SeventyC unk_0x54b8[0xa];
-	ThirtyFour unk_0x5990[0xa];
-	HasVF07 unk_0x5b98;
-	char unk_0x5b9c[0x50];
-	TwentyC unk_0x5bec;
-	HasVF07 unk_0x5c18;
-    char unk_0x5c1c[0x18];
-    EfftyFour unk_0x5c34[0x17];
-    EfftyFour unk_0x7220[0xe][0xa];
-	TwentyC unk_0xf790[0xa];
-	TwentyC unk_0xf948[0xa];
-	TwentyC unk_0xfb00[0xa];
-	FiftyC unk_0xfcb8[0xa];
-	Sixty unk_0x10050[0xa];
-	FiftyC unk_0x10410;
-	SixtyFour unk_0x1046c[0xa];
-	char unk_0x10854[0x38];
-	HasVF07 unk_0x1088c;
-	char unk_0x10890[0x98];
-	FiftyC unk_0x10928[0xa];
-	Thirty unk_0x10cc0[0xa];
-	SeventyFour unk_0x10ea0[0xa];
-	SeventyFour unk_0x11328[0xa];
-	SeventyFour unk_0x117b0[0xa];
-	HasVF07 unk_0x11c38;
+    WordNumDigit unk_0x0008[0x10];
+    WordNumDigit unk_0x0448[0xa];
+    WordFix<33u> unk_0x06f0[0xa];
+    WordFix<33u> unk_0x0a88[0xa];
+    WordNumDigit unk_0x0e20[0xa];
+    WordNumDigit unk_0x10c8[0xa];
+    WordNumDigit unk_0x1370;
+    WordNumDigit unk_0x13b4[0xa];
+    WordNumDigit unk_0x165c[0xa];
+    WordFix<9u> unk_0x1904;
+	WordFix<9u> unk_0x1930;
+	WordFix<9u> unk_0x195c;
+	WordKey<9u,int> unk_0x1988[0xa];
+	WordFix<9u> unk_0x1b90;
+    WordFix<9u> unk_0x1bbc;
+	WordFix<11u> unk_0x1be8;
+	WordFix<9u> unk_0x1c18;
+	WordFix<36u> unk_0x1c44[0xa];
+	WordFix<45u> unk_0x2004;
+	WordFix<45u> unk_0x2078;
+	WordKey<29u,int> unk_0x20ec[0xa];
+	WordKey<29u,int> unk_0x2484[0xa];
+	WordKey<29u,int> unk_0x281c[0xa];
+	WordKey<29u,int> unk_0x2bb4[0xa];
+	WordKey<57u,int> unk_0x2f4c[0xa];
+	WordKey<29u,int> unk_0x3514[0xa];
+	WordKey<29u,int> unk_0x38ac[0xa];
+	WordKey<29u,int> unk_0x3c44[0xa];
+	WordFix<12u> unk_0x3fdc;
+	WordFix<13u> unk_0x400c;
+	WordFix<45u> unk_0x4040[0xa];
+	WordFix<9u> unk_0x44c8[0xa];
+	WordFix<9u> unk_0x4680[0xa];
+	WordKey<85u,int> unk_0x4838[0xa];
+	WordFix<45u> unk_0x5030[0xa];
+	WordKey<45u,int> unk_0x54b8[0xa];
+	WordKey<9u,int> unk_0x5990[0xa];
+	WordFix<29u> unk_0x5b98;
+	WordFix<9u> unk_0x5bec;
+	WordFix<2u> unk_0x5c18;
+    WordFix<109u> unk_0x5c34[0x17];
+    WordFix<109u> unk_0x7220[0xe][0xa];
+	WordFix<9u> unk_0xf790[0xa];
+	WordFix<9u> unk_0xf948[0xa];
+	WordFix<9u> unk_0xfb00[0xa];
+	WordFix<33u> unk_0xfcb8[0xa];
+	WordFix<36u> unk_0x10050[0xa];
+	WordFix<33u> unk_0x10410;
+	WordFix<38u> unk_0x1046c[0xa];
+	WordFix<15u> unk_0x10854;
+	WordFix<65u> unk_0x1088c;
+	WordFix<33u> unk_0x10928[0xa];
+	WordFix<11u> unk_0x10cc0[0xa];
+	WordFix<45u> unk_0x10ea0[0xa];
+	WordFix<45u> unk_0x11328[0xa];
+	WordFix<45u> unk_0x117b0[0xa];
+	WordFix<64u> unk_0x11c38;
 };
 
 }  // namespace script

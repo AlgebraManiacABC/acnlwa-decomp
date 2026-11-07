@@ -4,11 +4,11 @@ namespace script {
 
 WordCPtr::~WordCPtr() {}
 
-void WordCPtr::VF02() {}
+ushort * WordCPtr::VF02() { return 0; }
 
-void WordCPtr::VF03() {}
+ushort * WordCPtr::VF03() { return word; }
 
-void WordCPtr::VF04() {}
+uint WordCPtr::VF04() { return capacity; }
 
 void WordCPtr::VF05() {}
 
@@ -18,10 +18,10 @@ void WordCPtr::VF07() {}
 
 void WordCPtr::VF08() {}
 
-void WordCPtr::VF09() {}
+uint WordCPtr::VF09() { return 0; }
 
-void WordCPtr::VF10() {}
+uint WordCPtr::VF10() { return 0; }
 
-void WordCPtr::VF11() {}
+uint WordCPtr::VF11() { return 0; }
 
 }  // namespace script

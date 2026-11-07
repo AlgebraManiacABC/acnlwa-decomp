@@ -9,27 +9,19 @@ template <unsigned int T0, typename T1>
 class WordKey : public ::script::WordFix<T0> {
 public:
     virtual ~WordKey();
-    virtual void VF05();
     virtual void VF07();
-    virtual void VF09();
-    virtual void VF10();
+
+	private:
+	T1 key;
+	uint unk_0x30;
 };
 
 template <unsigned int T0, typename T1>
-WordKey<T0, T1>::~WordKey() {}
-
-template <unsigned int T0, typename T1>
-void WordKey<T0, T1>::VF05() {}
-
-template <unsigned int T0, typename T1>
-void WordKey<T0, T1>::VF07() {}
-
-template <unsigned int T0, typename T1>
-void WordKey<T0, T1>::VF09() {}
-
-template <unsigned int T0, typename T1>
-void WordKey<T0, T1>::VF10() {}
-
+void WordKey<T0, T1>::VF07()
+{
+	this->WordPtr::VF07();
+	new (&this->unk_0x0c) helper(4, -1);
+}
 
 }  // namespace script
 

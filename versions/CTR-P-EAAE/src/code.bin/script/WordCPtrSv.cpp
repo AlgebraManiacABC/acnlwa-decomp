@@ -4,6 +4,6 @@ namespace script {
 
 WordCPtrSv::~WordCPtrSv() {}
 
-void WordCPtrSv::VF11() {}
+uint WordCPtrSv::VF11() { return 1; }
 
 }  // namespace script

@@ -32,29 +32,65 @@ void TalkInsert::VF93() {}
 
 void TalkInsert::VF102() {}
 
-void TalkInsert::VF119() {}
+WordNumDigit * TalkInsert::VF119()
+{
+	return &unk_0x11cd4;
+}
 
-void TalkInsert::VF120() {}
+WordFix<33u> * TalkInsert::VF120()
+{
+	return &unk_0x11d18;
+}
 
-void TalkInsert::VF121() {}
+WordFix<33u> * TalkInsert::VF121()
+{
+	return &unk_0x11d74;
+}
 
-void TalkInsert::VF122() {}
+WordNumDigit * TalkInsert::VF122()
+{
+	return &unk_0x11dd0;
+}
 
-void TalkInsert::VF123() {}
+WordNumDigit * TalkInsert::VF123()
+{
+	return &unk_0x11e14;
+}
 
-void TalkInsert::VF124() {}
+WordNumDigit * TalkInsert::VF124()
+{
+	return &unk_0x11e58;
+}
 
-void TalkInsert::VF135() {}
+WordPtr * TalkInsert::VF135()
+{
+	return &unk_0x11e9c;
+}
 
-void TalkInsert::VF143() {}
+WordFix<13u> * TalkInsert::VF143()
+{
+	return &unk_0x11ec8;
+}
 
-void TalkInsert::VF155() {}
+WordFix<12u> * TalkInsert::VF155()
+{
+	return &unk_0x11efc;
+}
 
-void TalkInsert::VF156() {}
+WordFix<13u> * TalkInsert::VF156()
+{
+	return &unk_0x11f2c;
+}
 
-void TalkInsert::VF163() {}
+WordFix<22u> * TalkInsert::VF163(uint r1)
+{
+	return &unk_0x11f60[r1];
+}
 
-void TalkInsert::VF172() {}
+WordPtr * TalkInsert::VF172()
+{
+	return &unk_0x12208;
+}
 
 void TalkInsert::VF189() {}
 

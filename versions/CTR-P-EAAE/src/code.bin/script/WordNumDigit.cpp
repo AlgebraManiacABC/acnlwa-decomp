@@ -2,14 +2,10 @@
 
 namespace script {
 
-WordNumDigit::~WordNumDigit() {}
-
-void WordNumDigit::VF05() {}
-
-void WordNumDigit::VF07() {}
-
-void WordNumDigit::VF09() {}
-
-void WordNumDigit::VF10() {}
+void WordNumDigit::VF07()
+{
+	this->WordPtr::VF07();
+	new (&unk_0x0c) helper(4, -1);
+}
 
 }  // namespace script

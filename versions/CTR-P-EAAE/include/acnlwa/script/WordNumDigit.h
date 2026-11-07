@@ -7,11 +7,11 @@ namespace script {
 
 class WordNumDigit : public ::script::WordFix<19u> {
 public:
-    virtual ~WordNumDigit();
-    virtual void VF05();
+    virtual ~WordNumDigit() {}
     virtual void VF07();
-    virtual void VF09();
-    virtual void VF10();
+	
+	char unk_0x3e;
+	uint unk_0x40;
 };
 
 }  // namespace script

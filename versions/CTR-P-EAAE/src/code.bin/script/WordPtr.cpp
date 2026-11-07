@@ -5,39 +5,49 @@ namespace script {
 
 WordPtr::~WordPtr() {}
 
-// TODO: verify FUN_005fcf94
-unsigned int WordPtr::VF02()
+ushort * WordPtr::VF02()
 {
-  int param_1 = (int)this;
-  return *(undefined4 *)(param_1 + 4);
+	return word;
 }
 
-// TODO: verify FUN_0075cc5c
-unsigned int WordPtr::VF03()
+ushort * WordPtr::VF03()
 {
-  int param_1 = (int)this;
-  return *(undefined4 *)(param_1 + 4);
+	return word;
 }
 
-// TODO: verify FUN_0075cc44
-unsigned int WordPtr::VF04()
+uint WordPtr::VF04()
 {
-  int param_1 = (int)this;
-  return *(undefined4 *)(param_1 + 8);
+	return capacity;
 }
 
-void WordPtr::VF05() {}
+void WordPtr::VF05(WordPtr * wp) {}
 
 void WordPtr::VF06() {}
 
-void WordPtr::VF07() {}
+void WordPtr::VF07() {
 
-void WordPtr::VF08() {}
+    if (word && capacity > 0)
+    {
+        ushort * wordEnd = word + capacity;
+        for (ushort * scan = word; scan < wordEnd; scan++) *scan = 0;
+    }
+}
 
-void WordPtr::VF09() {}
+void WordPtr::VF08(ushort c, uint n)
+{
+    if (!word) return;
+    if (capacity <= 0) return;
+    if (n == 0 || n >= capacity) n = capacity - 1;
+    ushort * wordEnd = word + n;
+    for (ushort * scan = word; scan < wordEnd; scan++)
+        *scan = c;
+    *wordEnd = 0;
+}
 
-void WordPtr::VF10() {}
+helper * WordPtr::VF09() { return 0; }
 
-void WordPtr::VF11() {}
+helper * WordPtr::VF10() { return 0; }
+
+uint WordPtr::VF11() { return 0; }
 
 }  // namespace script

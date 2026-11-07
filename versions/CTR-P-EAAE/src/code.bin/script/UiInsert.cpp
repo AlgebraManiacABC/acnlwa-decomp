@@ -2,6 +2,8 @@
 
 namespace script {
 
+WordPtr * FUN_005ea540(...);
+
 UiInsert::~UiInsert() {}
 
 void UiInsert::VF02() {}
@@ -28,27 +30,60 @@ void UiInsert::VF86() {}
 
 void UiInsert::VF93() {}
 
-void UiInsert::VF119() {}
+WordNumDigit * UiInsert::VF119()
+{
+	return &unk_0x11cd4;
+}
 
-void UiInsert::VF120() {}
+WordFix<33u> * UiInsert::VF120()
+{
+	return &unk_0x11d18;
+}
 
-void UiInsert::VF121() {}
+WordFix<33u> * UiInsert::VF121()
+{
+	return &unk_0x11d74;
+}
 
-void UiInsert::VF122() {}
+WordNumDigit * UiInsert::VF122()
+{
+	return &unk_0x11dd0;
+}
 
-void UiInsert::VF123() {}
+WordNumDigit * UiInsert::VF123()
+{
+	return &unk_0x11e14;
+}
 
-void UiInsert::VF124() {}
+WordNumDigit * UiInsert::VF124()
+{
+	return &unk_0x11e58;
+}
 
-void UiInsert::VF135() {}
+WordPtr * UiInsert::VF135()
+{
+	return FUN_005ea540(this);
+}
 
-void UiInsert::VF143() {}
+WordFix<13u> * UiInsert::VF143()
+{
+	return &unk_0x11e9c;
+}
 
-void UiInsert::VF155() {}
+WordFix<12u> * UiInsert::VF155()
+{
+	return &unk_0x11ed0;
+}
 
-void UiInsert::VF156() {}
+WordFix<13u> * UiInsert::VF156()
+{
+	return &unk_0x11f00;
+}
 
-void UiInsert::VF163() {}
+WordFix<22u> * UiInsert::VF163(uint r1)
+{
+	return &unk_0x11f34[r1];
+}
 
 void UiInsert::VF189() {}
 
