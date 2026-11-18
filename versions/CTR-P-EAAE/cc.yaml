@@ -22,7 +22,39 @@ presets:
     cc: armcc_4.1_1049
     flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections]
 
+dependencies:
+  # The nn namespace, kept in this repo for now. Headers are reachable as
+  # "nn/..." from every code.bin source; flags match code.bin's "*.cpp".
+  CTR_SDK:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  NEX:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  Pia:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  ImageDatabase:
+    sources: [Core, ImageIO]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, --gnu, -O3, -Otime]
+
 code.bin:
+  dependencies: [CTR_SDK, NEX, Pia, ImageDatabase]
+
   ignored:
     - ghidra/*
     - wip/*

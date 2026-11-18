@@ -22,6 +22,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          submodules: true
 
       - name: Checkout pipeline
         uses: actions/checkout@v4
@@ -36,7 +38,7 @@ jobs:
       - name: Set up tools and originals
         run: |
           ln -s /tools versions/${{ matrix.version }}/tools
-          ln -s /deps versions/${{ matrix.version }}/deps
+          ln -s /deps/* versions/${{ matrix.version }}/deps/
           cp -r /versions/${{ matrix.version }}/orig/. versions/${{ matrix.version }}/orig/
 
       - name: Run pipeline

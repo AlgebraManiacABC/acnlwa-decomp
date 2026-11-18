@@ -1,17 +1,17 @@
-#include "acnlwa/nn/fnd/IAllocator.h"
+#include "nn/fnd/fnd_Allocator.h"
 
 namespace {
 
 class CecAllocator : public ::nn::fnd::IAllocator {
 public:
-    virtual void VF00();
-    virtual void VF01();
+    virtual void* Allocate(size_t size, s32 alignment);
+    virtual void  Free(void* p);
     virtual ~CecAllocator();
 };
 
-void CecAllocator::VF00() {}
+void* CecAllocator::Allocate(size_t size, s32 alignment) { return 0; }
 
-void CecAllocator::VF01() {}
+void CecAllocator::Free(void* p) {}
 
 CecAllocator::~CecAllocator() {}
 

@@ -1,0 +1,20 @@
+#ifndef NN_PIA_INET_NATTRAVERSALTIMELIST_H
+#define NN_PIA_INET_NATTRAVERSALTIMELIST_H
+
+#include "acnlwa/acnlwa_todo_stubs.h"
+#include "nn/pia/common/FixedObjList.h"
+
+namespace nn {
+namespace pia {
+namespace inet {
+
+class NatTraversalTimeList : public ::nn::pia::common::FixedObjList< ::nn::pia::inet::NatTraversalTime,12u> {
+public:
+    virtual ~NatTraversalTimeList();
+};
+
+}  // namespace inet
+}  // namespace pia
+}  // namespace nn
+
+#endif  // NN_PIA_INET_NATTRAVERSALTIMELIST_H

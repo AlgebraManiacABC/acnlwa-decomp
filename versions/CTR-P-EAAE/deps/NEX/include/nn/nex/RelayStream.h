@@ -1,0 +1,19 @@
+#ifndef NN_NEX_RELAYSTREAM_H
+#define NN_NEX_RELAYSTREAM_H
+
+#include "nn/nex/Stream.h"
+
+namespace nn {
+namespace nex {
+
+class RelayStream : public ::nn::nex::Stream {
+public:
+    virtual ~RelayStream();
+    virtual void VF02();
+    virtual void VF03();
+};
+
+}  // namespace nex
+}  // namespace nn
+
+#endif  // NN_NEX_RELAYSTREAM_H

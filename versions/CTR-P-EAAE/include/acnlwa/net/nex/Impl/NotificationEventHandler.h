@@ -1,7 +1,7 @@
 #ifndef ACNLWA_NET_NEX_IMPL_NOTIFICATIONEVENTHANDLER_H
 #define ACNLWA_NET_NEX_IMPL_NOTIFICATIONEVENTHANDLER_H
 
-#include "acnlwa/nn/nex/NotificationEventHandler.h"
+#include "nn/nex/NotificationEventHandler.h"
 
 namespace net {
 namespace nex {

@@ -1,0 +1,23 @@
+#ifndef NN_PIA_INET_NEXNATTRAVERSALPROTOCOL_H
+#define NN_PIA_INET_NEXNATTRAVERSALPROTOCOL_H
+
+#include "nn/pia/transport/Protocol.h"
+
+namespace nn {
+namespace pia {
+namespace inet {
+
+class NexNatTraversalProtocol : public ::nn::pia::transport::Protocol {
+public:
+    virtual ~NexNatTraversalProtocol();
+    virtual void VF02();
+    virtual void VF03();
+    virtual void VF06();
+    virtual void VF08();
+};
+
+}  // namespace inet
+}  // namespace pia
+}  // namespace nn
+
+#endif  // NN_PIA_INET_NEXNATTRAVERSALPROTOCOL_H

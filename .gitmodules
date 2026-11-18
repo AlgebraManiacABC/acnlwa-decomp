@@ -1,0 +1,4 @@
+[submodule "versions/CTR-P-EAAE/deps/ImageDatabase"]
+	path = versions/CTR-P-EAAE/deps/ImageDatabase
+	url = https://github.com/ctrdecomp/ImageDatabase.git
+    branch = ACNL

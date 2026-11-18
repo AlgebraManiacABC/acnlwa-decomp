@@ -1,0 +1,20 @@
+#ifndef NN_PIA_SESSION_MESHEVENTLISTENER_H
+#define NN_PIA_SESSION_MESHEVENTLISTENER_H
+
+#include "nn/pia/common/RootObject.h"
+
+namespace nn {
+namespace pia {
+namespace session {
+
+class MeshEventListener : public ::nn::pia::common::RootObject {
+public:
+    virtual void VF00();
+    virtual void VF01();
+};
+
+}  // namespace session
+}  // namespace pia
+}  // namespace nn
+
+#endif  // NN_PIA_SESSION_MESHEVENTLISTENER_H

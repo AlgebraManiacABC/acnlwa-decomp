@@ -1,7 +1,7 @@
 #ifndef ACNLWA_NET_NEX_IMPL_MESSAGERECVHANDLER_H
 #define ACNLWA_NET_NEX_IMPL_MESSAGERECVHANDLER_H
 
-#include "acnlwa/nn/nex/MessagingNotificationHandler.h"
+#include "nn/nex/MessagingNotificationHandler.h"
 
 namespace net {
 namespace nex {

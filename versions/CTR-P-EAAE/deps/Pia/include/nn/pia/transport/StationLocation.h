@@ -1,0 +1,23 @@
+#ifndef NN_PIA_TRANSPORT_STATIONLOCATION_H
+#define NN_PIA_TRANSPORT_STATIONLOCATION_H
+
+#include "nn/pia/common/RootObject.h"
+
+namespace nn {
+namespace pia {
+namespace transport {
+
+class StationLocation : public ::nn::pia::common::RootObject {
+public:
+    virtual ~StationLocation();
+    virtual void VF02();
+    virtual void VF03();
+    virtual void VF04();
+    virtual void VF05();
+};
+
+}  // namespace transport
+}  // namespace pia
+}  // namespace nn
+
+#endif  // NN_PIA_TRANSPORT_STATIONLOCATION_H

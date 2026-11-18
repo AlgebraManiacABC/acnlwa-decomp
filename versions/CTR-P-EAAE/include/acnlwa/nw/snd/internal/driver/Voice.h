@@ -1,7 +1,7 @@
 #ifndef ACNLWA_NW_SND_INTERNAL_DRIVER_VOICE_H
 #define ACNLWA_NW_SND_INTERNAL_DRIVER_VOICE_H
 
-#include "acnlwa/nn/snd/CTR/WaveBuffer.h"
+#include "nn/snd/CTR/WaveBuffer.h"
 
 namespace nw {
 namespace snd {

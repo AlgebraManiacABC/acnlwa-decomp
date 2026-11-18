@@ -2,9 +2,9 @@
 
 namespace photo {
 
-void Allocator::VF00() {}
+void* Allocator::Allocate(size_t size, s32 alignment) { return 0; }
 
-void Allocator::VF01() {}
+void Allocator::Free(void* p) {}
 
 Allocator::~Allocator() {}
 

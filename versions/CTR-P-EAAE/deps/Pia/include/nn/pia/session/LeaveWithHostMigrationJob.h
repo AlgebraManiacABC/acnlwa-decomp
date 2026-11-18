@@ -1,0 +1,22 @@
+#ifndef NN_PIA_SESSION_LEAVEWITHHOSTMIGRATIONJOB_H
+#define NN_PIA_SESSION_LEAVEWITHHOSTMIGRATIONJOB_H
+
+#include "nn/pia/common/StepSequenceJob.h"
+
+namespace nn {
+namespace pia {
+namespace session {
+
+class LeaveWithHostMigrationJob : public ::nn::pia::common::StepSequenceJob {
+public:
+    virtual ~LeaveWithHostMigrationJob();
+    virtual void VF05();
+    virtual void VF06() = 0;
+    virtual void VF07();
+};
+
+}  // namespace session
+}  // namespace pia
+}  // namespace nn
+
+#endif  // NN_PIA_SESSION_LEAVEWITHHOSTMIGRATIONJOB_H
