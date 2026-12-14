@@ -213,7 +213,7 @@ int FUN_00143530(int param_1)
     return param_1 + *(int *)(param_1 + 0xc);
 }
 
-void FUN_001435c8(int param_1)
+__declspec(noinline) void FUN_001435c8(int param_1)
 {
     *(undefined4 *)(param_1 + 0x1c) = 0xffffffff;
     return;
@@ -237,7 +237,7 @@ int FUN_00152ad4(int param_1)
     return param_1 * 0x70 + 0x18;
 }
 
-undefined4 FUN_001531b8(uint param_1)
+__declspec(noinline) undefined4 FUN_001531b8(uint param_1)
 {
     int iVar1;
     undefined4 uVar2;
@@ -2000,7 +2000,7 @@ bool FUN_00309958(int param_1,uint param_2)
     return (*(uint *)(param_1 + 0x44) & 1 << (param_2 & 0xff)) != 0;
 }
 
-bool FUN_00309ef0(int param_1)
+__declspec(noinline) bool FUN_00309ef0(int param_1)
 {
     return *(byte *)(param_1 + 8) < 0x21;
 }
@@ -2974,7 +2974,7 @@ void FUN_0042632c(undefined1 *param_1)
     return;
 }
 
-void FUN_00426348(int param_1)
+__declspec(noinline) void FUN_00426348(int param_1)
 {
     *(undefined1 *)(param_1 + 0x10) = 1;
     return;
@@ -3011,7 +3011,7 @@ void FUN_00426650(undefined4 *param_1)
     return;
 }
 
-void FUN_00426664(undefined4 *param_1,undefined4 *param_2)
+__declspec(noinline) void FUN_00426664(undefined4 *param_1,undefined4 *param_2)
 {
     *param_1 = *param_2;
     *(undefined2 *)(param_1 + 1) = *(undefined2 *)(param_2 + 1);
@@ -3046,7 +3046,7 @@ undefined4 FUN_00426810(int param_1,undefined2 param_2)
     return 0;
 }
 
-void FUN_00426830(int param_1)
+__declspec(noinline) void FUN_00426830(int param_1)
 {
     *(undefined4 *)(param_1 + 4) = 0;
     *(undefined2 *)(param_1 + 8) = 0;
@@ -3054,7 +3054,7 @@ void FUN_00426830(int param_1)
     return;
 }
 
-int FUN_00426950(int param_1,int param_2)
+__declspec(noinline) int FUN_00426950(int param_1,int param_2)
 {
     if (param_1 != param_2) {
         ((int (*)())FUN_00426664)(param_1 + 4,param_2 + 4);
@@ -3671,7 +3671,7 @@ int FUN_00484618(int param_1,undefined4 param_2)
     return iVar1 + param_1 + 0x3f94;
 }
 
-int FUN_004873f0(int param_1)
+__declspec(noinline) int FUN_004873f0(int param_1)
 {
     return param_1 * 0xc;
 }
@@ -3740,7 +3740,7 @@ undefined4 * FUN_004be744(undefined4 *param_1,undefined4 param_2,undefined4 para
     return param_1;
 }
 
-void FUN_004bfc64(int param_1)
+__declspec(noinline) void FUN_004bfc64(int param_1)
 {
     *(undefined4 *)(param_1 + 4) = 0;
     *(undefined1 *)(param_1 + 0xc) = 0x2f;
@@ -3780,7 +3780,7 @@ void FUN_004c57b0(int param_1)
     return;
 }
 
-void FUN_004c6548(undefined4 *param_1)
+__declspec(noinline) void FUN_004c6548(undefined4 *param_1)
 {
     *param_1 = 0;
     param_1[1] = 0;
@@ -3840,7 +3840,7 @@ void FUN_004c92dc(int param_1,int param_2)
     return;
 }
 
-void FUN_004c92e8(int param_1)
+__declspec(noinline) void FUN_004c92e8(int param_1)
 {
     *(undefined4 *)(param_1 + 0x38) = 0;
     *(undefined4 *)(param_1 + 0x3c) = 0;
@@ -4059,7 +4059,7 @@ void FUN_004ead98(int param_1,undefined4 param_2,undefined4 param_3,undefined4 p
     return;
 }
 
-int FUN_004eb254(int param_1)
+__declspec(noinline) int FUN_004eb254(int param_1)
 {
     return param_1 * 0x108 + 0x9c9198;
 }
@@ -4638,7 +4638,7 @@ undefined4 FUN_00584074(void)
     return 0x989bd8;
 }
 
-undefined4 FUN_00584134(void)
+__declspec(noinline) undefined4 FUN_00584134(void)
 {
     return 0x98a030;
 }
@@ -5645,7 +5645,7 @@ void FUN_006148cc(undefined4 *param_1)
     return;
 }
 
-void FUN_00615508(undefined4 *param_1)
+__declspec(noinline) void FUN_00615508(undefined4 *param_1)
 {
     *param_1 = 0;
     param_1[1] = 0;
@@ -5660,7 +5660,7 @@ undefined4 FUN_00615520(undefined4 param_1)
     return param_1;
 }
 
-void FUN_00615534(undefined4 *param_1)
+__declspec(noinline) void FUN_00615534(undefined4 *param_1)
 {
     *param_1 = 0;
     param_1[1] = 0;
@@ -5814,7 +5814,7 @@ void FUN_00624990(int param_1)
     return;
 }
 
-void FUN_00624c68(undefined1 *param_1)
+__declspec(noinline) void FUN_00624c68(undefined1 *param_1)
 {
     *param_1 = 0;
     param_1[1] = 0;
@@ -7804,12 +7804,12 @@ int FUN_0073f490(int param_1)
     return param_1 + *(int *)(param_1 + 0x3c);
 }
 
-int FUN_0073f49c(int param_1)
+__declspec(noinline) int FUN_0073f49c(int param_1)
 {
     return param_1 + *(int *)(param_1 + 0x24);
 }
 
-int FUN_0073f4a8(int param_1)
+__declspec(noinline) int FUN_0073f4a8(int param_1)
 {
     return param_1 + *(int *)(param_1 + 4);
 }
@@ -7894,7 +7894,7 @@ int FUN_00745f74(int param_1)
     return *(int *)(param_1 + 4) + 0xbc;
 }
 
-int FUN_00745f80(int param_1)
+__declspec(noinline) int FUN_00745f80(int param_1)
 {
     return *(int *)(param_1 + 4) + 0x4c;
 }
@@ -7972,12 +7972,12 @@ int FUN_007482ac(int param_1)
     return param_1 + 8;
 }
 
-int FUN_007482bc(int *param_1)
+__declspec(noinline) int FUN_007482bc(int *param_1)
 {
     return (param_1[2] - *param_1) + 1;
 }
 
-int FUN_00748310(int param_1)
+__declspec(noinline) int FUN_00748310(int param_1)
 {
     return (*(int *)(param_1 + 0xc) - *(int *)(param_1 + 4)) + 1;
 }
@@ -8134,12 +8134,12 @@ undefined2 FUN_00755994(int param_1)
     return *(undefined2 *)(*(int *)(param_1 + 4) + 8);
 }
 
-undefined2 FUN_007559a0(int param_1)
+__declspec(noinline) undefined2 FUN_007559a0(int param_1)
 {
     return *(undefined2 *)(*(int *)(param_1 + 4) + 0xc);
 }
 
-undefined2 FUN_007559ac(int param_1)
+__declspec(noinline) undefined2 FUN_007559ac(int param_1)
 {
     return *(undefined2 *)(*(int *)(param_1 + 4) + 10);
 }
@@ -8174,7 +8174,7 @@ undefined1 FUN_00755a8c(int param_1)
     return *(undefined1 *)(*(int *)(param_1 + 4) + 1);
 }
 
-undefined4 FUN_00755a98(int param_1)
+__declspec(noinline) undefined4 FUN_00755a98(int param_1)
 {
     return *(undefined4 *)(*(int *)(param_1 + 4) + 4);
 }
@@ -8541,7 +8541,7 @@ undefined1 FUN_0075dbbc(undefined1 *param_1)
     return *param_1;
 }
 
-uint FUN_0075dbc4(uint *param_1)
+__declspec(noinline) uint FUN_0075dbc4(uint *param_1)
 {
     return *param_1 & 1;
 }
@@ -9169,7 +9169,7 @@ void FUN_007753b4(int param_1)
     return;
 }
 
-void FUN_0077955c(undefined4 *param_1)
+__declspec(noinline) void FUN_0077955c(undefined4 *param_1)
 {
     *param_1 = 0;
     *(undefined1 *)(param_1 + 1) = 0;
@@ -9191,7 +9191,7 @@ void FUN_00779598(undefined4 *param_1)
     return;
 }
 
-void FUN_007795bc(undefined4 *param_1)
+__declspec(noinline) void FUN_007795bc(undefined4 *param_1)
 {
     *param_1 = 0;
     param_1[1] = 0;
@@ -9211,7 +9211,7 @@ void FUN_00779600(uint *param_1,uint param_2)
     return;
 }
 
-void FUN_00779638(uint *param_1,uint param_2)
+__declspec(noinline) void FUN_00779638(uint *param_1,uint param_2)
 {
     uint uVar1;
     
