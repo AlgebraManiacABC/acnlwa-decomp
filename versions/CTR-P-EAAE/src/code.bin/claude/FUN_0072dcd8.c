@@ -1,7 +1,0 @@
-#include "../../../include/types.h"
-
-uint FUN_0072dcd8(uint *param_1)
-
-{
-  return *param_1 & 0x3f;
-}
