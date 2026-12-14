@@ -1,8 +1,0 @@
-#include "../../../include/types.h"
-
-void FUN_006f0024(undefined4 *param_1)
-
-{
-  *param_1 = 1;
-  return;
-}
