@@ -6,6 +6,13 @@ undefined2 FUN_007559ac(int param_1);
 undefined4 FUN_00755a98(int param_1);
 uint FUN_0075dbc4(uint *param_1);
 void FUN_00615508(undefined4 *param_1);
+void FUN_00426348(int param_1);
+void FUN_004c92e8(int param_1);
+void FUN_00615534(undefined4 *param_1);
+void FUN_00624c68(undefined1 *param_1);
+void FUN_0077955c(undefined4 *param_1);
+void FUN_007795bc(undefined4 *param_1);
+void FUN_00779638(uint *param_1,uint param_2);
 
 undefined4 FUN_0011e180(undefined4 param_1)
 {
@@ -1242,7 +1249,7 @@ void FUN_002a6594(int *param_1)
 void FUN_002a701c(int param_1)
 {
     ((int (*)())FUN_00615508)();
-    FUN_00615534(param_1 + 0x10);
+    ((int (*)())FUN_00615534)(param_1 + 0x10);
     *(undefined1 *)(param_1 + 0x26) = 0;
     *(undefined1 *)(param_1 + 0x27) = 0;
     *(undefined4 *)(param_1 + 0x28) = 0;
@@ -2230,7 +2237,7 @@ void FUN_0032b4c0(int param_1)
 
 int FUN_0032ccb0(int param_1)
 {
-    FUN_007795bc(param_1 + 4);
+    ((int (*)())FUN_007795bc)(param_1 + 4);
     *(undefined4 *)(param_1 + 0xd) = 0;
     *(undefined4 *)(param_1 + 0x11) = 0;
     *(undefined1 *)(param_1 + 0x15) = 0;
@@ -2908,7 +2915,7 @@ void FUN_0041c174(int param_1,int param_2)
 
 undefined4 FUN_0041cba8(int param_1)
 {
-    FUN_00426348(*(undefined4 *)(param_1 + 0x14));
+    ((int (*)())FUN_00426348)(*(undefined4 *)(param_1 + 0x14));
     return 0;
 }
 
@@ -3050,7 +3057,7 @@ void FUN_00426830(int param_1)
 int FUN_00426950(int param_1,int param_2)
 {
     if (param_1 != param_2) {
-        FUN_00426664(param_1 + 4,param_2 + 4);
+        ((int (*)())FUN_00426664)(param_1 + 4,param_2 + 4);
         *(undefined2 *)(param_1 + 0xc) = *(undefined2 *)(param_2 + 0xc);
     }
     return param_1;
@@ -3451,7 +3458,7 @@ undefined4 FUN_0045842c(int param_1)
 void FUN_00459bb8(undefined4 *param_1)
 {
     param_1[1] = 0;
-    FUN_00426830(param_1 + 3);
+    ((int (*)())FUN_00426830)(param_1 + 3);
     *(undefined1 *)(param_1 + 7) = 0;
     *param_1 = 0;
     return;
@@ -3799,7 +3806,7 @@ void FUN_004c8288(int param_1)
 {
     if (*(char *)(param_1 + 400) != '\0') {
         FUN_004c5750(param_1 + 0x11c);
-        FUN_004c92e8(param_1 + 0x13c);
+        ((int (*)())FUN_004c92e8)(param_1 + 0x13c);
         *(undefined1 *)(param_1 + 400) = 0;
     }
     FUN_004bfc64(param_1);
@@ -5081,7 +5088,7 @@ void FUN_005c00f0(int param_1,uint param_2,byte param_3)
 
 undefined4 FUN_005c0204(undefined4 param_1)
 {
-    FUN_00779638(param_1,0xffffffff);
+    ((int (*)())FUN_00779638)(param_1,0xffffffff);
     return param_1;
 }
 
@@ -5748,7 +5755,7 @@ void FUN_006214a0(undefined4 param_1,undefined4 param_2)
 
 void FUN_00623168(int param_1)
 {
-    FUN_0077955c();
+    ((int (*)())FUN_0077955c)();
     *(undefined1 *)(param_1 + 5) = 0;
     *(undefined1 *)(param_1 + 6) = 0;
     return;
@@ -5795,7 +5802,7 @@ void FUN_00623e3c(undefined4 *param_1)
 void FUN_0062478c(undefined1 *param_1)
 {
     *param_1 = 0;
-    FUN_00624c68(param_1 + 8);
+    ((int (*)())FUN_00624c68)(param_1 + 8);
     param_1[0xe] = 0;
     param_1[0xf] = 0;
     return;
@@ -8040,7 +8047,7 @@ undefined2 FUN_00752914(undefined2 *param_1)
 
 void FUN_00752990(int param_1)
 {
-    FUN_007482bc(param_1 + 0x10);
+    ((int (*)())FUN_007482bc)(param_1 + 0x10);
     return;
 }
 
