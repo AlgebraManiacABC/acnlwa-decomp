@@ -4899,11 +4899,11 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "00156860","FUN_00156860","Global",$a,00000428,".text","Ghidra",true
 "00156c88","CFLi_UnpackRFLMiiDataCore","Global",$a,000004dc,".text","CTR-P-ADCK",false
 "00157164","$d","Global",$d,0000000c,".text","Mapping",false
-"00157170","CFLi_UnwrapMiiData_00157170","Global",$a,0000001c,".text","CTR-P-ADCK",true
-"0015718c","CFLi_UnwrapMiiData_0015718c","Global",$a,0000001c,".text","CTR-P-ADCK",true
+"00157170","_Z27CFLi_UnwrapMiiData_00157170PvPKv","Global",$a,0000001c,".text","CTR-P-ADCK",true
+"0015718c","_Z27CFLi_UnwrapMiiData_0015718cPvPKv","Global",$a,0000001c,".text","CTR-P-ADCK",true
 "001571a8","CFLi_VerifyCharInfo","Global",$a,0000034c,".text","CTR-P-ADCK",false
-"001574f4","CFLi_WrapMiiData_001574f4","Global",$a,0000001c,".text","CTR-P-ADCK",true
-"00157510","CFLi_WrapMiiData_00157510","Global",$a,0000001c,".text","CTR-P-ADCK",true
+"001574f4","_Z25CFLi_WrapMiiData_001574f4PvPKv","Global",$a,0000001c,".text","CTR-P-ADCK",true
+"00157510","_Z25CFLi_WrapMiiData_00157510PvPKv","Global",$a,0000001c,".text","CTR-P-ADCK",true
 "0015752c","FUN_0015752c","Global",$a,000000b8,".text","Ghidra",true
 "001575e4","FUN_001575e4","Global",$a,000000d0,".text","Ghidra",true
 "001576b4","$d","Global",$d,00000004,".text","Mapping",false
