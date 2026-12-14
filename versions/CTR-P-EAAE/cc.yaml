@@ -58,7 +58,6 @@ code.bin:
   presets:
     thumb:
       - claude_thumb.c
-      - FUN_00100794.c
       - __rt_SIGPVFN.c
       - std__string__operator=_0030784c.c
 

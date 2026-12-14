@@ -1,6 +1,8 @@
 #include "../../include/types.h"
 
+#pragma thumb
 void FUN_00100794(void) {}
+#pragma arm
 
 void FUN_0012d198(void) {}
 
