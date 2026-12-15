@@ -2900,10 +2900,10 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "0013ba4c","$d","Global",$d,00000004,".text","Mapping",false
 "0013ba50","_ZN4sead8AudioMgr4exitEv","Global",$a,000000b0,".text","CTR-P-ADCK",false
 "0013bb00","_ZN4sead8ListNode6erase_Ev_0013bb00","Global",$a,00000030,".text","CTR-P-ADCK",true
-"0013bb30","ranqd2","Global",$a,00000044,".text","AlgebraManiacABC",false
-"0013bb74","RAND_A","Global",$d,00000004,".text","AlgebraManiacABC",false
-"0013bb78","RAND_B","Global",$d,00000004,".text","AlgebraManiacABC",false
-"0013bb7c","ONE_f","Global",$d,00000004,".text","Float",false
+"0013bb30","ranqd2_seeded","Global",$a,00000044,".text","AlgebraManiacABC",true
+"0013bb74","RAND_A","Global",$d,00000004,".text","AlgebraManiacABC",true
+"0013bb78","RAND_B","Global",$d,00000004,".text","AlgebraManiacABC",true
+"0013bb7c","ONE_f","Global",$d,00000004,".text","Float",true
 "0013bb80","FUN_0013bb80","Global",$a,00000004,".text","Ghidra",true
 "0013bb84","FUN_0013bb84","Global",$a,00000004,".text","Ghidra",true
 "0013bb88","FUN_0013bb88","Global",$a,00000044,".text","Ghidra",true
@@ -31903,9 +31903,9 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "0047df8c","$d","Global",$d,00000008,".text","Mapping",false
 "0047df94","FUN_0047df94","Global",$a,00000038,".text","Ghidra",true
 "0047dfcc","$d","Global",$d,0000000c,".text","Mapping",false
-"0047dfd8","FUN_0047dfd8","Global",$a,00000050,".text","Ghidra",true
+"0047dfd8","_ZN2nn4math7CosFIdxEf","Global",$a,00000050,".text","bowling",false
 "0047e028","$d","Global",$d,0000000c,".text","Mapping",false
-"0047e034","FUN_0047e034","Global",$a,0000006c,".text","Ghidra",true
+"0047e034","_ZN2nn4math7SinFIdxEf","Global",$a,0000006c,".text","bowling",false
 "0047e0a0","$d","Global",$d,00000010,".text","Mapping",false
 "0047e0b0","_ZN2nn4math9VEC3CrossEPNS0_4VEC3EPKS1_S4_","Global",$a,00000034,".text","CTR-P-ADCK",false
 "0047e0e4","_ZN2nn4nstd9TSNPrintfEPcjPKcz","Global",$a,0000001c,".text","CTR-P-ADCK",false
@@ -39989,7 +39989,7 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "00565bec","FUN_00565bec","Global",$a,0000000c,".text","Ghidra",true
 "00565bf8","$d","Global",$d,00000004,".text","Mapping",false
 "00565bfc","FUN_00565bfc","Global",$a,00000004,".text","Ghidra",true
-"00565c00","ranqd2_skip_next","Global",$a,00000008,".text","AlgebraManiacABC",false
+"00565c00","ranqd2","Global",$a,00000008,".text","AlgebraManiacABC",false
 "00565c08","$d","Global",$d,00000004,".text","Mapping",false
 "00565c0c","ranqd2_ranged_from_seed_2_dup","Global",$a,00000004,".text","AlgebraManiacABC",false
 "00565c10","ranqd2_ranged_from_seed_2","Global",$a,00000020,".text","AlgebraManiacABC",false
@@ -44962,7 +44962,7 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "005d1f98","$d","Global",$d,00000004,".text","Mapping",false
 "005d1f9c","FUN_005d1f9c","Global",$a,00000014,".text","Ghidra",true
 "005d1fb0","$d","Global",$d,00000004,".text","Mapping",false
-"005d1fb4","FUN_005d1fb4","Global",$a,0000008c,".text","Ghidra",true
+"005d1fb4","_Z16box_muller_shortjf","Global",$a,0000008c,".text","Ghidra",true
 "005d2040","$d","Global",$d,0000001c,".text","Mapping",false
 "005d205c","FUN_005d205c","Global",$a,00000014,".text","Ghidra",true
 "005d2070","$d","Global",$d,00000004,".text","Mapping",false
@@ -61383,7 +61383,7 @@ Location,Name,Namespace,Mode,Size,Segment,Provenance,Placeholder
 "0077a7c0","$d","Global",$d,00000008,".text","Mapping",false
 "0077a7c8","FUN_0077a7c8","Global",$a,00000190,".text","Ghidra",true
 "0077a958","$d","Global",$d,00000044,".text","Mapping",false
-"0077a99c","FUN_0077a99c","Global",$a,00000184,".text","Ghidra",true
+"0077a99c","__hardfp_logf","Global",$a,00000184,".text","CTR-P-ADCK",false
 "0077ab20","$d","Global",$d,0000003c,".text","Mapping",false
 "0077ab5c","FUN_0077ab5c","Global",$a,00000098,".text","Ghidra",true
 "0077abf4","$d","Global",$d,00000004,".text","Mapping",false

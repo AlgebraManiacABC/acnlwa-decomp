@@ -98,8 +98,9 @@ Functions which just return immediately.
 
 ## ranqd* random number generators
 
-Named after the "quick and dirty" generators `ranqd1` and `ranqd2` in
-*Numerical Recipes in C*, §7.1. The game's constants match:
+Named after the "quick and dirty" generators `ranqd1` (integer)
+and `ranqd2` (float) in *Numerical Recipes in C* (2e), §7.1.
+The game's constants match:
 
 - `RAND_A` = `0x0019660d` = 1664525 and `RAND_B` = `0x3c6ef35f` = 1013904223,
   the LCG `idum = 1664525*idum + 1013904223` (constants credited there to
