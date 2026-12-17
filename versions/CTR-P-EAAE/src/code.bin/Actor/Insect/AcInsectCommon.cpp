@@ -2,7 +2,8 @@
 #include "types.h"
 
 extern "C" {
-int FUN_00701694(...);
+
+Item_t FUN_00701694(...);
 }
 
 AcInsectCommon::~AcInsectCommon() {}
@@ -20,11 +21,9 @@ int AcInsectCommon::Process_VF11() {}
 unsigned int AcInsectCommon::Process_VF12() {}
 
 // TODO: verify FUN_0071866c
-void AcInsectCommon::VF17(int param_2)
+Item_t AcInsectCommon::VF17(int param_1)
 {
-  undefined4 param_1 = (undefined4)this;
-  FUN_00701694(param_1,*(undefined1 *)(param_2 + 0xc9),*(undefined2 *)(param_2 + 0xc4));
-  return;
+	return FUN_00701694(unk_0xc9, unk_0xc4);
 }
 
 void AcInsectCommon::VF19() {}
@@ -51,9 +50,9 @@ void AcInsectCommon::VF31() {}
 
 void AcInsectCommon::VF32() {}
 
-void AcInsectCommon::VF33() {}
+float AcInsectCommon::VF33() {}
 
-void AcInsectCommon::VF34() {}
+int AcInsectCommon::VF34() {}
 
 void AcInsectCommon::VF36() {}
 

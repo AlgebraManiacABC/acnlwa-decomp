@@ -44,9 +44,9 @@ void AcFishFieldBase::VF31() {}
 
 void AcFishFieldBase::VF32() {}
 
-void AcFishFieldBase::VF33() {}
+float AcFishFieldBase::VF33() {}
 
-void AcFishFieldBase::VF34() {}
+int AcFishFieldBase::VF34() {}
 
 void AcFishFieldBase::VF35() {}
 

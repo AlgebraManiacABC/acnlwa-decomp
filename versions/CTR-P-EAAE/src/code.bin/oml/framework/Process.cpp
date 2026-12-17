@@ -4,12 +4,6 @@
 namespace oml {
 namespace framework {
 
-// TODO: verify FUN_00521ae0
-void Process::Process_VF00()
-{}
-
-void Process::Process_VF01() {}
-
 int Process::Process_VF02() {}
 
 unsigned int Process::Process_VF03()

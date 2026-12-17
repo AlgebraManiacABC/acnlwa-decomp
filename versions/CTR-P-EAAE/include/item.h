@@ -3,11 +3,27 @@
 
 #include "types.h"
 
-typedef struct Item_t
+struct Item_t
 {
-    ushort id;
-    ushort flags;
-} Item_t;
+	~Item_t() {}
+	Item_t() { id = 0x7FFE; flags = 0; }
+	Item_t(Item_t * other) { id = other->id; flags = other->flags; }
+	Item_t * operator=(Item_t * other) { id = other->id; flags = other->flags; return this; }
+	bool operator==(ushort _id) { return id & 0x8000 == _id; }
+
+	ushort id;
+	ushort flags;
+};
+
+typedef enum ItemKind {
+    KIND_INSECT = 36,
+    KIND_FEATHER = 37,
+    KIND_SNOWCRYSTAL = 38,
+	KIND_FISH = 39,
+    KIND_AMULET = 152,
+    KIND_SMP = 154,
+    PLACEHOLDER = 256
+}    ItemKind_t;
 
 typedef enum ItemSource {
     NO_SOURCE=0,
@@ -57,9 +73,9 @@ typedef enum ItemSource {
     JINGLE_WALL_FLOOR=168,
     CHOCOLATE_HEART=170,
     NUM_SOURCES=185
-} ItemSource;
+} ItemSource_t;
 
-typedef struct ItemParam_t
+typedef struct ItemParam
 {
     undefined field0_0x0;
     undefined field1_0x1;

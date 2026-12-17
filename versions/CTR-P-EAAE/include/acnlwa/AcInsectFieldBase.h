@@ -15,8 +15,8 @@ public:
     virtual void VF30();
     virtual void VF31();
     virtual void VF32();
-    virtual void VF33();
-    virtual void VF34();
+    virtual float VF33();
+    virtual int VF34();
     virtual void VF36();
     virtual void VF38();
     virtual void VF39();

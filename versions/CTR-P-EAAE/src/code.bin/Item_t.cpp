@@ -1,4 +1,4 @@
-#include "../../../include/item.h"
+#include "item.h"
 
 #define DAT_0053608c 0x953238
 #define ModelNames (0x871AC4)
@@ -18,7 +18,7 @@ bool Item_IsID(Item_t *item, ushort item_id)
 
 bool Item_IsNullItem(Item_t * item)
 {
-    return (item->id & 0x7fff) == 0x7ffe;
+    return (item->id & ~0x8000) == 0x7ffe;
 }
 
 uint Item_IsValidID(Item_t * item)
@@ -141,3 +141,10 @@ uint Item_IsFromGracieGrace(Item_t *item)
     }
     return 0;
 }
+
+void FUN_002fd050(Item_t * item, ushort id)
+{
+    item->id = item->id & 0x8000;
+    item->id |= (id & ~0x8000);
+}
+

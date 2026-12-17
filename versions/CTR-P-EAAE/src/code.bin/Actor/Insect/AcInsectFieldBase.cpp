@@ -20,9 +20,9 @@ void AcInsectFieldBase::VF31() {}
 
 void AcInsectFieldBase::VF32() {}
 
-void AcInsectFieldBase::VF33() {}
+float AcInsectFieldBase::VF33() {}
 
-void AcInsectFieldBase::VF34() {}
+int AcInsectFieldBase::VF34() {}
 
 void AcInsectFieldBase::VF36() {}
 
