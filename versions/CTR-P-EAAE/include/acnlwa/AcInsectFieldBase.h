@@ -36,6 +36,9 @@ public:
     virtual void VF53();
     virtual void VF54();
     virtual void VF55();
+
+private:
+	char unk_0x18c[0x44];
 };
 
 #endif  // ACNLWA_ACINSECTFIELDBASE_H

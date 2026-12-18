@@ -31,6 +31,8 @@ private:
 	unsigned short unk_0xc6;
 	char unk_0xc8;
 	char unk_0xc9;
+	char unk_0xca[2];
+	char unk_0xcc[0xc0];
 };
 
 #endif  // ACNLWA_ACINSECTCOMMON_H

@@ -21,6 +21,9 @@ public:
     virtual void VF47();
     virtual void VF48();
     virtual void VF49();
+
+private:
+	char unk_0x18c[0x80];
 };
 
 #endif  // ACNLWA_ACFSFDSHADOW_H

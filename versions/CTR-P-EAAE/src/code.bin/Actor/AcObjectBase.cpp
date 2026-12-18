@@ -2,3 +2,5 @@
 
 AcObjectBase::~AcObjectBase() {}
 
+void AcObjectBase::VF31() {}
+
