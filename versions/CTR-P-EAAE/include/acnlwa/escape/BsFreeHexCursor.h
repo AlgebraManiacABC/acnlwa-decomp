@@ -9,6 +9,8 @@ namespace escape {
 class BsFreeHexCursor : public ::UtlBase< ::Base> {
 public:
     virtual ~BsFreeHexCursor();
+
+    virtual void BsFreeHexCursor_VF22();
 };
 
 }  // namespace escape

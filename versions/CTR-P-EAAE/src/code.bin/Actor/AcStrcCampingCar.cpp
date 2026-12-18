@@ -21,6 +21,54 @@ unsigned int AcStrcCampingCar::DemoActor_VF20() {}
 
 int * AcStrcCampingCar::DemoActor_VF22() {}
 
+unsigned int AcStrcCampingCar::AcStrc_VF30() {}
+
+unsigned int AcStrcCampingCar::AcStrc_VF31() {}
+
+void AcStrcCampingCar::AcStrc_VF32() {}
+
+unsigned int AcStrcCampingCar::AcStrc_VF33() {}
+
+unsigned int AcStrcCampingCar::AcStrc_VF34() {}
+
+unsigned int AcStrcCampingCar::AcStrc_VF35() {}
+
+void AcStrcCampingCar::AcStrc_VF36() {}
+
+void AcStrcCampingCar::AcStrc_VF37() {}
+
+void AcStrcCampingCar::AcStrc_VF38() {}
+
+void AcStrcCampingCar::AcStrc_VF39() {}
+
+void AcStrcCampingCar::AcStrc_VF40() {}
+
+void AcStrcCampingCar::AcStrc_VF41() {}
+
+void AcStrcCampingCar::AcStrc_VF42() {}
+
+void AcStrcCampingCar::AcStrc_VF43() {}
+
+void AcStrcCampingCar::AcStrc_VF44() {}
+
+void AcStrcCampingCar::AcStrc_VF45() {}
+
+void AcStrcCampingCar::AcStrc_VF46() {}
+
+void AcStrcCampingCar::AcStrc_VF47() {}
+
+void AcStrcCampingCar::AcStrc_VF48() {}
+
+void AcStrcCampingCar::AcStrc_VF49() {}
+
+void AcStrcCampingCar::AcStrc_VF50() {}
+
+void AcStrcCampingCar::AcStrc_VF51() {}
+
+void AcStrcCampingCar::AcStrc_VF52() {}
+
+void AcStrcCampingCar::AcStrc_VF53() {}
+
 unsigned int AcStrcCampingCar::UtlBase_VF30() {}
 
 unsigned int AcStrcCampingCar::UtlBase_VF31() {}
@@ -31,55 +79,7 @@ unsigned int AcStrcCampingCar::UtlBase_VF33() {}
 
 unsigned int AcStrcCampingCar::UtlBase_VF34() {}
 
-unsigned int AcStrcCampingCar::UtlBase_VF35() {}
-
-void AcStrcCampingCar::VF36() {}
-
-void AcStrcCampingCar::VF37() {}
-
-void AcStrcCampingCar::VF38() {}
-
-void AcStrcCampingCar::VF39() {}
-
-void AcStrcCampingCar::VF40() {}
-
-void AcStrcCampingCar::VF41() {}
-
-void AcStrcCampingCar::VF42() {}
-
-void AcStrcCampingCar::VF43() {}
-
-void AcStrcCampingCar::VF44() {}
-
-void AcStrcCampingCar::VF45() {}
-
-void AcStrcCampingCar::VF46() {}
-
-void AcStrcCampingCar::VF47() {}
-
-void AcStrcCampingCar::VF48() {}
-
-void AcStrcCampingCar::VF49() {}
-
-void AcStrcCampingCar::VF50() {}
-
-void AcStrcCampingCar::VF51() {}
-
-void AcStrcCampingCar::VF52() {}
-
-void AcStrcCampingCar::VF53() {}
-
-void AcStrcCampingCar::VF54() {}
-
-void AcStrcCampingCar::VF55() {}
-
-void AcStrcCampingCar::VF56() {}
-
-void AcStrcCampingCar::VF57() {}
-
-void AcStrcCampingCar::VF58() {}
-
-unsigned int AcStrcCampingCar::VF59()
+unsigned int AcStrcCampingCar::UtlBase_VF35()
 {
     FUN_002504e0(&this->unk_0x5a0);
     FUN_002504e0(&this->unk_0x600);

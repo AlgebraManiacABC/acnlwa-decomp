@@ -11,6 +11,8 @@ public:
     };
 
     virtual ~AcNpcOut();
+
+    virtual void AcNpcOut_VF105();
 };
 
 #endif  // ACNLWA_ACNPCOUT_H

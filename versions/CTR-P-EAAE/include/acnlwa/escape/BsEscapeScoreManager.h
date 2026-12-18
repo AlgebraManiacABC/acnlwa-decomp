@@ -9,6 +9,8 @@ namespace escape {
 class BsEscapeScoreManager : public ::UtlBase< ::Base> {
 public:
     virtual ~BsEscapeScoreManager();
+
+    virtual void BsEscapeScoreManager_VF22();
 };
 
 }  // namespace escape

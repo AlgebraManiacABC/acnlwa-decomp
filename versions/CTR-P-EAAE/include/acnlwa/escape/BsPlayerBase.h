@@ -9,6 +9,9 @@ namespace escape {
 class BsPlayerBase : public ::UtlBase< ::Base> {
 public:
     virtual ~BsPlayerBase();
+
+    virtual void BsPlayerBase_VF22();
+    virtual void BsPlayerBase_VF23();
 };
 
 }  // namespace escape

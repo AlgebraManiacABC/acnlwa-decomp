@@ -8,6 +8,10 @@ namespace escape {
 class BsEscapeEventTurnStart : public ::escape::BsEscapeEventBase {
 public:
     virtual ~BsEscapeEventTurnStart();
+
+    virtual void BsEscapeEventTurnStart_VF39();
+    virtual void BsEscapeEventTurnStart_VF40();
+    virtual void BsEscapeEventTurnStart_VF41();
 };
 
 }  // namespace escape

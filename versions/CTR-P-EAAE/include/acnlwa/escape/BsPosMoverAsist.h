@@ -9,6 +9,8 @@ namespace escape {
 class BsPosMoverAsist : public ::UtlBase< ::Base> {
 public:
     virtual ~BsPosMoverAsist();
+
+    virtual void BsPosMoverAsist_VF22();
 };
 
 }  // namespace escape

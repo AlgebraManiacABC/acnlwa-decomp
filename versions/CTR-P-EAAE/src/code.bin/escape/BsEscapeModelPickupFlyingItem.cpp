@@ -30,34 +30,6 @@ void BsEscapeModelPickupFlyingItem::Process_VF13() {}
 
 void BsEscapeModelPickupFlyingItem::Base_VF15() {}
 
-void BsEscapeModelPickupFlyingItem::Actor_VF16() {}
-
-void BsEscapeModelPickupFlyingItem::DemoActor_VF17() {}
-
-unsigned char BsEscapeModelPickupFlyingItem::DemoActor_VF18() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF19() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF20() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF21() {}
-
-int * BsEscapeModelPickupFlyingItem::DemoActor_VF22() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF23() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF24() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF25() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF26() {}
-
-bool BsEscapeModelPickupFlyingItem::DemoActor_VF27() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF28() {}
-
-unsigned int BsEscapeModelPickupFlyingItem::DemoActor_VF29() {}
-
 unsigned int BsEscapeModelPickupFlyingItem::UtlBase_VF30() {}
 
 unsigned int BsEscapeModelPickupFlyingItem::UtlBase_VF31() {}
@@ -67,5 +39,33 @@ void BsEscapeModelPickupFlyingItem::UtlBase_VF32() {}
 unsigned int BsEscapeModelPickupFlyingItem::UtlBase_VF33() {}
 
 unsigned int BsEscapeModelPickupFlyingItem::UtlBase_VF34() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::UtlBase_VF35() {}
+
+int * BsEscapeModelPickupFlyingItem::BsEscModelBase_VF22() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF23() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF24() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF25() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF26() {}
+
+bool BsEscapeModelPickupFlyingItem::BsEscModelBase_VF27() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF28() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF29() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF30() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF31() {}
+
+void BsEscapeModelPickupFlyingItem::BsEscModelBase_VF32() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF33() {}
+
+unsigned int BsEscapeModelPickupFlyingItem::BsEscModelBase_VF34() {}
 
 }  // namespace escape

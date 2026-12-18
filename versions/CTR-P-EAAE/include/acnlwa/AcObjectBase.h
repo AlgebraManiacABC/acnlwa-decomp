@@ -27,7 +27,7 @@ public:
     virtual void VF28() = 0;
     virtual void VF29();
     virtual void VF30();
-    virtual void VF31();
+    virtual void VF31() {}
     virtual void VF32();
     virtual float VF33() { return 0.0f; }
     virtual int VF34() { return 1; }
