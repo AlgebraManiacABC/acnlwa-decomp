@@ -8,6 +8,9 @@
 class AcIsFdFeather : public ::AcInsectFieldFly, public ::ResourceGetSklVisMat, public ::ObjectState< ::AcIsFdFeather> {
 public:
     virtual ~AcIsFdFeather();
+
+private:
+    char unk_0x240[0x28];
 };
 
 #endif  // ACNLWA_ACISFDFEATHER_H

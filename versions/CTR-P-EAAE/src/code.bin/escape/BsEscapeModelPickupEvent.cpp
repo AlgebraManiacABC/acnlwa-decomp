@@ -30,34 +30,6 @@ void BsEscapeModelPickupEvent::Process_VF13() {}
 
 void BsEscapeModelPickupEvent::Base_VF15() {}
 
-void BsEscapeModelPickupEvent::Actor_VF16() {}
-
-void BsEscapeModelPickupEvent::DemoActor_VF17() {}
-
-unsigned char BsEscapeModelPickupEvent::DemoActor_VF18() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF19() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF20() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF21() {}
-
-int * BsEscapeModelPickupEvent::DemoActor_VF22() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF23() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF24() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF25() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF26() {}
-
-bool BsEscapeModelPickupEvent::DemoActor_VF27() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF28() {}
-
-unsigned int BsEscapeModelPickupEvent::DemoActor_VF29() {}
-
 unsigned int BsEscapeModelPickupEvent::UtlBase_VF30() {}
 
 unsigned int BsEscapeModelPickupEvent::UtlBase_VF31() {}
@@ -67,5 +39,33 @@ void BsEscapeModelPickupEvent::UtlBase_VF32() {}
 unsigned int BsEscapeModelPickupEvent::UtlBase_VF33() {}
 
 unsigned int BsEscapeModelPickupEvent::UtlBase_VF34() {}
+
+unsigned int BsEscapeModelPickupEvent::UtlBase_VF35() {}
+
+int * BsEscapeModelPickupEvent::BsEscModelBase_VF22() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF23() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF24() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF25() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF26() {}
+
+bool BsEscapeModelPickupEvent::BsEscModelBase_VF27() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF28() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF29() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF30() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF31() {}
+
+void BsEscapeModelPickupEvent::BsEscModelBase_VF32() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF33() {}
+
+unsigned int BsEscapeModelPickupEvent::BsEscModelBase_VF34() {}
 
 }  // namespace escape

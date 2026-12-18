@@ -8,6 +8,9 @@
 class AcIsFdDragonfly : public ::AcInsectFieldStraight, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdDragonfly> {
 public:
     virtual ~AcIsFdDragonfly();
+
+private:
+    char unk_0x23c[0x4c];
 };
 
 #endif  // ACNLWA_ACISFDDRAGONFLY_H

@@ -8,6 +8,9 @@
 class AcIsFdFly : public ::AcInsectFieldFly, public ::ResourceGetSkeletal, public ::ObjectState< ::AcIsFdFly> {
 public:
     virtual ~AcIsFdFly();
+
+private:
+    char unk_0x208[0x50];
 };
 
 #endif  // ACNLWA_ACISFDFLY_H

@@ -6,6 +6,9 @@
 class AcInsectFieldSwim : public ::AcInsectFieldBase {
 public:
     virtual ~AcInsectFieldSwim();
+
+private:
+    char unk_0x1d0[0x10];
 };
 
 #endif  // ACNLWA_ACINSECTFIELDSWIM_H

@@ -8,6 +8,8 @@ namespace escape {
 class BsEscapeEventDayStart : public ::escape::BsEscapeEventBase {
 public:
     virtual ~BsEscapeEventDayStart();
+
+    virtual void BsEscapeEventDayStart_VF39();
 };
 
 }  // namespace escape

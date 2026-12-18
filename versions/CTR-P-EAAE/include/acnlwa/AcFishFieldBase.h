@@ -30,8 +30,8 @@ public:
     virtual void VF30();
     virtual void VF31();
     virtual void VF32();
-    virtual void VF33();
-    virtual void VF34();
+    virtual float VF33();
+    virtual int VF34();
     virtual void VF35();
     virtual void VF36();
     virtual void VF37();
@@ -47,6 +47,9 @@ public:
     virtual void VF47();
     virtual void VF48();
     virtual void VF49() = 0;
+	
+private:
+	char unk_0x100[0x8c];
 };
 
 #endif  // ACNLWA_ACFISHFIELDBASE_H

@@ -9,6 +9,8 @@ namespace escape {
 class BsEscapeBgmManager : public ::UtlBase< ::Base> {
 public:
     virtual ~BsEscapeBgmManager();
+
+    virtual void BsEscapeBgmManager_VF22();
 };
 
 }  // namespace escape

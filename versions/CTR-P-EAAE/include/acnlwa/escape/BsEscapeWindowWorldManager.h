@@ -9,6 +9,10 @@ namespace escape {
 class BsEscapeWindowWorldManager : public ::UtlBase< ::Base> {
 public:
     virtual ~BsEscapeWindowWorldManager();
+
+    virtual void BsEscapeWindowWorldManager_VF22();
+    virtual void BsEscapeWindowWorldManager_VF23();
+    virtual void BsEscapeWindowWorldManager_VF24();
 };
 
 }  // namespace escape

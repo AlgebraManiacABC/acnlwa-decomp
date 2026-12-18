@@ -14,6 +14,8 @@ public:
     virtual void Process_VF10();
     virtual int Process_VF11();
     virtual void Base_VF15();
+	
+	static void operator delete(void * p) { ::delete p; }
 };
 
 #endif  // ACNLWA_BASE_H

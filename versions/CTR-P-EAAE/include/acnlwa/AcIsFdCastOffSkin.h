@@ -8,6 +8,9 @@
 class AcIsFdCastOffSkin : public ::AcInsectFieldBase, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdCastOffSkin> {
 public:
     virtual ~AcIsFdCastOffSkin();
+
+private:
+    char unk_0x21c[0xc];
 };
 
 #endif  // ACNLWA_ACISFDCASTOFFSKIN_H

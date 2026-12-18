@@ -15,8 +15,8 @@ public:
     virtual void VF30();
     virtual void VF31();
     virtual void VF32();
-    virtual void VF33();
-    virtual void VF34();
+    virtual float VF33();
+    virtual int VF34();
     virtual void VF36();
     virtual void VF38();
     virtual void VF39();
@@ -36,6 +36,9 @@ public:
     virtual void VF53();
     virtual void VF54();
     virtual void VF55();
+
+private:
+	char unk_0x18c[0x44];
 };
 
 #endif  // ACNLWA_ACINSECTFIELDBASE_H

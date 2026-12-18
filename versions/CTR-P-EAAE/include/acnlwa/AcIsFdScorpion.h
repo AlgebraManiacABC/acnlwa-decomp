@@ -8,6 +8,9 @@
 class AcIsFdScorpion : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdScorpion> {
 public:
     virtual ~AcIsFdScorpion();
+
+private:
+    char unk_0x228[0x3c];
 };
 
 #endif  // ACNLWA_ACISFDSCORPION_H

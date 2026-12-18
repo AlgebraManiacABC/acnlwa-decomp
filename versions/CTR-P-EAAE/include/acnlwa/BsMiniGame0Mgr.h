@@ -11,6 +11,10 @@ public:
     };
 
     virtual ~BsMiniGame0Mgr();
+
+    virtual void BsMiniGame0Mgr_VF22();
+    virtual void BsMiniGame0Mgr_VF23();
+    virtual void BsMiniGame0Mgr_VF24();
 };
 
 #endif  // ACNLWA_BSMINIGAME0MGR_H

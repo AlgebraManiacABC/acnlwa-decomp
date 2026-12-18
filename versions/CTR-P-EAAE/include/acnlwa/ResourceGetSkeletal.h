@@ -13,6 +13,9 @@ public:
     virtual void ResourceGetSkeletal_VF06();
     virtual void ResourceGetSkeletal_VF07();
     virtual void ResourceGetSkeletal_VF08();
+
+private:
+    char unk_0x04[0x2c];
 };
 
 #endif  // ACNLWA_RESOURCEGETSKELETAL_H

@@ -8,6 +8,9 @@
 class AcIsFdFlower : public ::AcInsectFieldBase, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdFlower> {
 public:
     virtual ~AcIsFdFlower();
+
+private:
+    char unk_0x21c[0x34];
 };
 
 #endif  // ACNLWA_ACISFDFLOWER_H

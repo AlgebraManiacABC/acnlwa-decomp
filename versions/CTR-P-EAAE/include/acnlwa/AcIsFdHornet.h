@@ -8,6 +8,9 @@
 class AcIsFdHornet : public ::AcInsectFieldFlyPursue, public ::ResourceGetSklVisMat, public ::ObjectState< ::AcIsFdHornet> {
 public:
     virtual ~AcIsFdHornet();
+
+private:
+    char unk_0x250[0x4c];
 };
 
 #endif  // ACNLWA_ACISFDHORNET_H

@@ -8,6 +8,10 @@ namespace escape {
 class BsEscapeEventBattle : public ::escape::BsEscapeEventBase {
 public:
     virtual ~BsEscapeEventBattle();
+
+    virtual void BsEscapeEventBattle_VF39();
+    virtual void BsEscapeEventBattle_VF40();
+    virtual void BsEscapeEventBattle_VF41();
 };
 
 }  // namespace escape

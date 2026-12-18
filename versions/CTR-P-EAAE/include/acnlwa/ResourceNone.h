@@ -11,6 +11,9 @@ public:
     virtual void ResourceNone_VF04();
     virtual void ResourceNone_VF05();
     virtual void ResourceNone_VF06();
+
+private:
+    char unk_0x04[0x2c];
 };
 
 #endif  // ACNLWA_RESOURCENONE_H

@@ -8,6 +8,9 @@
 class AcIsFdTigerBeetle : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdTigerBeetle> {
 public:
     virtual ~AcIsFdTigerBeetle();
+
+private:
+    char unk_0x228[0x38];
 };
 
 #endif  // ACNLWA_ACISFDTIGERBEETLE_H

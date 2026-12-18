@@ -8,6 +8,9 @@
 class AcIsFdButterfly : public ::AcInsectFieldFly, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdButterfly> {
 public:
     virtual ~AcIsFdButterfly();
+
+private:
+    char unk_0x220[0x58];
 };
 
 #endif  // ACNLWA_ACISFDBUTTERFLY_H

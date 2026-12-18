@@ -8,6 +8,9 @@
 class AcStrcCoolerBox : public ::UtlBase< ::AcStrc>, public ::ObjTalkRecept {
 public:
     virtual ~AcStrcCoolerBox();
+
+    virtual void AcStrcCoolerBox_VF60();
+    virtual void AcStrcCoolerBox_VF61();
 };
 
 #endif  // ACNLWA_ACSTRCCOOLERBOX_H

@@ -8,6 +8,9 @@
 class AcIsFdSpider : public ::AcInsectFieldBase, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdSpider> {
 public:
     virtual ~AcIsFdSpider();
+
+private:
+    char unk_0x21c[0x30];
 };
 
 #endif  // ACNLWA_ACISFDSPIDER_H

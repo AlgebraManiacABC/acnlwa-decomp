@@ -8,6 +8,8 @@
 class AcStrcBbsBird : public ::UtlBase< ::AcStrc>, public ::bgcheck::MoveBg {
 public:
     virtual ~AcStrcBbsBird();
+
+    virtual void AcStrcBbsBird_VF60();
 };
 
 #endif  // ACNLWA_ACSTRCBBSBIRD_H

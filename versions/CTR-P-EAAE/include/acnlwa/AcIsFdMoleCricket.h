@@ -8,6 +8,9 @@
 class AcIsFdMoleCricket : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdMoleCricket> {
 public:
     virtual ~AcIsFdMoleCricket();
+
+private:
+    char unk_0x228[0x38];
 };
 
 #endif  // ACNLWA_ACISFDMOLECRICKET_H

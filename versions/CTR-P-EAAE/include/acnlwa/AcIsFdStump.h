@@ -8,6 +8,9 @@
 class AcIsFdStump : public ::AcInsectFieldBase, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdStump> {
 public:
     virtual ~AcIsFdStump();
+
+private:
+    char unk_0x21c[0x24];
 };
 
 #endif  // ACNLWA_ACISFDSTUMP_H

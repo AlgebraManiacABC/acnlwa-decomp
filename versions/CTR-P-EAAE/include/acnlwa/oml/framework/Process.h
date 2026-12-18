@@ -6,8 +6,7 @@ namespace framework {
 
 class Process {
 public:
-    virtual void Process_VF00();
-    virtual void Process_VF01();
+    virtual ~Process() {}
     virtual int Process_VF02();
     virtual unsigned int Process_VF03();
     virtual void Process_VF04();
@@ -21,6 +20,8 @@ public:
     virtual unsigned int Process_VF12();
     virtual void Process_VF13();
     virtual void Process_VF14();
+	
+	void operator delete(void * p) {}
 };
 
 }  // namespace framework

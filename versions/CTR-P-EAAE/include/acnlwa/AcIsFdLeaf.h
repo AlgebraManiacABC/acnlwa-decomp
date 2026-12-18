@@ -8,6 +8,9 @@
 class AcIsFdLeaf : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdLeaf> {
 public:
     virtual ~AcIsFdLeaf();
+
+private:
+    char unk_0x228[0x34];
 };
 
 #endif  // ACNLWA_ACISFDLEAF_H
