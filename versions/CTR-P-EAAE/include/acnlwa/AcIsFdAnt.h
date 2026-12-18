@@ -8,6 +8,9 @@
 class AcIsFdAnt : public ::AcInsectFieldBase, public ::ResourceGetSklVisMat, public ::ObjectState< ::AcIsFdAnt> {
 public:
     virtual ~AcIsFdAnt();
+
+private:
+    char unk_0x23c[0x14];
 };
 
 #endif  // ACNLWA_ACISFDANT_H

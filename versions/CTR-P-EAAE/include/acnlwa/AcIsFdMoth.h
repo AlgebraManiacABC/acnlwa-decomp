@@ -8,6 +8,9 @@
 class AcIsFdMoth : public ::AcInsectFieldFly, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdMoth> {
 public:
     virtual ~AcIsFdMoth();
+
+private:
+    char unk_0x220[0x48];
 };
 
 #endif  // ACNLWA_ACISFDMOTH_H

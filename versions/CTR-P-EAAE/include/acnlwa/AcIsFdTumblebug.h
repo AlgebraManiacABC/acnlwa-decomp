@@ -8,6 +8,9 @@
 class AcIsFdTumblebug : public ::AcInsectFieldBase, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdTumblebug> {
 public:
     virtual ~AcIsFdTumblebug();
+
+private:
+    char unk_0x21c[0x60];
 };
 
 #endif  // ACNLWA_ACISFDTUMBLEBUG_H

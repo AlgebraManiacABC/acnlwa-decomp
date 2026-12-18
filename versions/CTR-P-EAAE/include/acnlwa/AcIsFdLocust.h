@@ -8,6 +8,9 @@
 class AcIsFdLocust : public ::AcInsectFieldStraight, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdLocust> {
 public:
     virtual ~AcIsFdLocust();
+
+private:
+    char unk_0x23c[0x38];
 };
 
 #endif  // ACNLWA_ACISFDLOCUST_H

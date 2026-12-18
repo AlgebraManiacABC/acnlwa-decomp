@@ -49,7 +49,7 @@ public:
     virtual void VF49() = 0;
 	
 private:
-	char unk_0x04[0x188];
+	char unk_0x100[0x8c];
 };
 
 #endif  // ACNLWA_ACFISHFIELDBASE_H

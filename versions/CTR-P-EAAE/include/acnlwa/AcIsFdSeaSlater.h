@@ -8,6 +8,9 @@
 class AcIsFdSeaSlater : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdSeaSlater> {
 public:
     virtual ~AcIsFdSeaSlater();
+
+private:
+    char unk_0x228[0x24];
 };
 
 #endif  // ACNLWA_ACISFDSEASLATER_H

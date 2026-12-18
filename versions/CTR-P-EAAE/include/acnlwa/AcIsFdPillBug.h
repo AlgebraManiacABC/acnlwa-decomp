@@ -8,6 +8,9 @@
 class AcIsFdPillBug : public ::AcInsectFieldRestless, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdPillBug> {
 public:
     virtual ~AcIsFdPillBug();
+
+private:
+    char unk_0x228[0x38];
 };
 
 #endif  // ACNLWA_ACISFDPILLBUG_H

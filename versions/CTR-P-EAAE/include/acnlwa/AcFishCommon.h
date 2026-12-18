@@ -6,6 +6,9 @@
 class AcFishCommon : public ::AcObjectBase {
 public:
     virtual ~AcFishCommon();
+
+private:
+    char unk_0x04[0xcc];
 };
 
 #endif  // ACNLWA_ACFISHCOMMON_H

@@ -8,6 +8,9 @@
 class AcIsFdSnowCrystal : public ::AcInsectFieldFly, public ::ResourceGetSklVis, public ::ObjectState< ::AcIsFdSnowCrystal> {
 public:
     virtual ~AcIsFdSnowCrystal();
+
+private:
+    char unk_0x220[0x24];
 };
 
 #endif  // ACNLWA_ACISFDSNOWCRYSTAL_H

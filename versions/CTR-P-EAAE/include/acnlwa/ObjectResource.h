@@ -13,6 +13,9 @@ public:
     virtual void ObjectResource_VF08();
     virtual void ObjectResource_VF09();
     virtual void ObjectResource_VF10();
+
+private:
+    char unk_0x04[0x4];
 };
 
 #endif  // ACNLWA_OBJECTRESOURCE_H
