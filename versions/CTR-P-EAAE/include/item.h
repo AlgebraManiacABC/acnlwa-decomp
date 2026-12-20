@@ -171,8 +171,7 @@ typedef enum ItemKind {
     KIND_AMULET=152,
     KIND_TROPHY=153,
     KIND_SMP=154,
-    KIND_OOBA=155,
-	KIND_PLACEHOLDER=256
+    KIND_OOBA=155
 }    ItemKind_t;
 
 typedef enum ItemSource {
