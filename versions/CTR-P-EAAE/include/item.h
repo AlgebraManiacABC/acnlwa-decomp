@@ -9,7 +9,7 @@ struct Item_t
 	Item_t() { id = 0x7FFE; flags = 0; }
 	Item_t(Item_t * other) { id = other->id; flags = other->flags; }
 	Item_t * operator=(Item_t * other) { id = other->id; flags = other->flags; return this; }
-	bool operator==(ushort _id) { return id & 0x8000 == _id; }
+	bool operator==(ushort _id) { return (id & 0x8000) == _id; }
 
 	ushort id;
 	ushort flags;
