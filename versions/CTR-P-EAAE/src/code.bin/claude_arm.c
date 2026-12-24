@@ -1,4 +1,4 @@
-#include "../../include/types.h"
+#include "types.h"
 
 /* Opaque references to functions defined below, so callers compile as if they were external */
 int ext_FUN_001435c8() __asm("FUN_001435c8");

@@ -17,6 +17,7 @@ jobs:
 
     strategy:
       matrix:
+        # Add CTR-P-EGDE and CTR-U-EGDE once they have symbol CSVs
         version: [CTR-P-EAAE]
       fail-fast: false
 
@@ -38,8 +39,9 @@ jobs:
 
       - name: Set up tools and originals
         run: |
-          ln -s /tools versions/${{ matrix.version }}/tools
-          ln -s /deps/* versions/${{ matrix.version }}/deps/
+          ln -s /tools tools
+          ln -s /deps/* deps/
+          mkdir -p versions/${{ matrix.version }}/orig
           cp -r /versions/${{ matrix.version }}/orig/. versions/${{ matrix.version }}/orig/
 
       - name: Run pipeline

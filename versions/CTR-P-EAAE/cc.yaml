@@ -1,53 +1,3 @@
-compilers:
-  armcc_4.1_1049: deps/armstd_4.1_1049
-
-default:
-  cc: armcc_4.1_1049
-  flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
-
-presets:
-  thumb:
-    cc: armcc_4.1_1049
-    flags: [--thumb, --split-sections]
-
-  heavy:
-    cc: armcc_4.1_1049
-    flags: [-O3, --split-sections]
-
-  decomp.me:
-    cc: armcc_4.1_1049
-    flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections]
-
-dependencies:
-  # The nn namespace, kept in this repo for now. Headers are reachable as
-  # "nn/..." from every code.bin source; flags match code.bin's "*.cpp".
-  CTR_SDK:
-    sources: [src]
-    include: [include]
-    "*.cpp":
-      cc: armcc_4.1_1049
-      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
-
-  NEX:
-    sources: [src]
-    include: [include]
-    "*.cpp":
-      cc: armcc_4.1_1049
-      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
-
-  Pia:
-    sources: [src]
-    include: [include]
-    "*.cpp":
-      cc: armcc_4.1_1049
-      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
-
-  ImageDatabase:
-    sources: [Core, ImageIO]
-    "*.cpp":
-      cc: armcc_4.1_1049
-      flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, --gnu, -O3, -Otime]
-
 code.bin:
   dependencies: [CTR_SDK, NEX, Pia, ImageDatabase]
 
@@ -60,23 +10,13 @@ code.bin:
       - claude_thumb.c
       - __rt_SIGPVFN.c
       - std__string__operator=_0030784c.c
-
-    heavy:
-      - FUN_002fd050.c
-
+    cpp:
+      - "*.cpp"
   
   nninitRegion.c:
     cc: armcc_4.1_1049
     flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime, -Ospace]
 
-  "*.cpp":
-    cc: armcc_4.1_1049
-    flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
-
-  Item/Item*.c:
-    cc: armcc_4.1_1049
-    flags: [-O3, -Otime, --cpu=MPCore, --split-sections]
-    
   FUN_0024a5f4.c:
     cc: armcc_4.1_1049
     flags: [-Otime, --cpu=MPCore, --split-sections]
