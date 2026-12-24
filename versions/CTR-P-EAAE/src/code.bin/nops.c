@@ -1,4 +1,4 @@
-#include "../../include/types.h"
+#include "types.h"
 
 #pragma thumb
 void FUN_00100794(void) {}
