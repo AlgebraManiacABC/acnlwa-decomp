@@ -1,4 +1,4 @@
-#include "../../include/types.h"
+#include "types.h"
 
 undefined4 FUN_00100cfc(int *param_1)
 {

@@ -1,0 +1,43 @@
+compilers:
+  armcc_4.1_1049: deps/armstd_4.1_1049
+
+default:
+  cc: armcc_4.1_1049
+  flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+presets:
+  thumb:
+    cc: armcc_4.1_1049
+    flags: [--thumb, --split-sections]
+    
+  cpp:
+    cc: armcc_4.1_1049
+    flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+dependencies:
+  CTR_SDK:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  NEX:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  Pia:
+    sources: [src]
+    include: [include]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpp, --cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, -O3, -Otime]
+
+  ImageDatabase:
+    sources: [Core, ImageIO]
+    "*.cpp":
+      cc: armcc_4.1_1049
+      flags: [--cpu=MPCore, --fpmode=fast, --apcs=/interwork, --split-sections, --gnu, -O3, -Otime]

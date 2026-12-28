@@ -1,4 +1,4 @@
-#include "../../include/types.h"
+#include "types.h"
 
 float FUN_001a4f78(void)
 {
