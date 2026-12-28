@@ -18,7 +18,7 @@ jobs:
     strategy:
       matrix:
         # Add CTR-P-EGDE and CTR-U-EGDE once they have symbol CSVs
-        version: [CTR-P-EGDE, CTR-P-EAAE]
+        version: [CTR-P-EGDE, CTR-P-EAAE, CTR-U-EGDE]
       fail-fast: false
 
     steps:
